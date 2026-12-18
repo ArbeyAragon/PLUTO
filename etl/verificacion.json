@@ -1,0 +1,2081 @@
+[
+ {
+  "g": [
+   "impuestos",
+   "deuda"
+  ],
+  "v": {
+   "verdicts": [
+    {
+     "ref": "tax_multiplier_advanced",
+     "verdict": "confirmed",
+     "reason": "Alesina et al. text: a tax-based plan of 1% of GDP is followed by a 2% GDP fall, lasting several years; a spending-based plan costs about 1/2 point for under two years. Romer & Romer: max -3.08% after ten quarters (t=-3.53). The -1.11% (t=-2.21, nine quarters) uses cyclically adjusted revenue, which the authors call biased toward zero, so -1.1 is a weak bound rather than a credible estimate. Note: the Alesina paper also says transfers are not akin to negative taxes, so transfer cuts and tax rises need separate multipliers.",
+     "url": "https://didattica.unibocconi.it/mypage/upload/48917_20180516_102507_PP_2018_1_6P.PDF"
+    },
+    {
+     "ref": "tax_multiplier_vat_linear",
+     "verdict": "corrected",
+     "corrected_central": -1.7,
+     "corrected_low": -3.6,
+     "corrected_high": -1.2,
+     "reason": "The 2016 draft figures are quoted correctly, but they are superseded. The December 2018 World Bank version (WPS8668) gives -1.1 on impact and -1.7 after eight quarters with t=1.5, i.e. not significant at conventional levels. It splits into -3.6 for industrial Europe and -1.2 for the rest of the world. Low and high here are those two sub-samples, not a confidence interval. Use by region.",
+     "url": "https://openknowledge.worldbank.org/bitstreams/29e77a4b-1bda-5b01-a369-daed0578ebbb/download"
+    },
+    {
+     "ref": "tax_multiplier_vat_low_initial_rate",
+     "verdict": "confirmed",
+     "reason": "2016 draft: virtually zero below 15%. The later World Bank version keeps the result but moves the threshold to 14%. Bangladesh, New Zealand (15) and Venezuela (16) therefore sit just above it. The -0.5 low bound is judgement, as stated.",
+     "url": "https://openknowledge.worldbank.org/bitstreams/29e77a4b-1bda-5b01-a369-daed0578ebbb/download"
+    },
+    {
+     "ref": "tax_multiplier_vat_high_initial_rate",
+     "verdict": "corrected",
+     "corrected_central": -3.8,
+     "corrected_low": -5,
+     "corrected_high": -1.7,
+     "reason": "-4.7 (t=2.4) at 25% is correctly read from the 2016 draft, but the 2018 version reports -3.8 (t=2.1) at an initial rate of 22%, and about -5 only where both the rate and the change are large. Redefine the parameter at 22%. High is the newer linear estimate, used as a conservative bound. The final 2021 journal text was not opened.",
+     "url": "https://openknowledge.worldbank.org/bitstreams/29e77a4b-1bda-5b01-a369-daed0578ebbb/download"
+    },
+    {
+     "ref": "multiplier_effect_of_small_changes",
+     "verdict": "confirmed",
+     "reason": "Draft states the multiplier is zero in particular when the change is lower than 1 percentage point. The later version keeps the small-change result. Do not let the model chain many 0.9-point rises as costless: the paper estimates individual changes, not a cumulative sequence.",
+     "url": "https://www.bde.es/f/webpi/SES/seminars/2017/files/sie1713.pdf"
+    },
+    {
+     "ref": "eti_long_run",
+     "verdict": "confirmed",
+     "reason": "Paper states that the most reliable longer-run estimates range from 0.12 to 0.4, with other countries mostly in the same range. I did not see 0.25 as the recommended midpoint in this text; it is simply the approximate middle of the range.",
+     "url": "https://eml.berkeley.edu/~saez/saez-slemrod-giertzJEL09elasticity.pdf"
+    },
+    {
+     "ref": "top_rate_revenue_maximising",
+     "verdict": "corrected",
+     "corrected_central": 0.71,
+     "corrected_low": 0.556,
+     "corrected_high": 0.84,
+     "reason": "55.6% is correctly quoted, but it is an illustration with e=0.5, described in the paper as mid to upper range. It is inconsistent with the dataset's own eti_long_run central of 0.25. With a=1.6, e=0.25 gives 71%, and e=0.12 gives 84% (my arithmetic with the paper's formula). Use e=0.5 as the cautious low end. The paper itself says a lower ETI implies the US rate is far from the Laffer peak.",
+     "url": "https://eml.berkeley.edu/~saez/saez-slemrod-giertzJEL09elasticity.pdf"
+    },
+    {
+     "ref": "labour_tax_laffer_peak",
+     "verdict": "corrected",
+     "corrected_central": 0.61,
+     "corrected_low": 0.35,
+     "corrected_high": 0.63,
+     "reason": "I read both tables: US 22+39.9=61.9, EU-14 34+26.8=60.8, Germany 34+28.5=62.5, France 39+21.4=60.4, UK 24+33.2=57.2, Finland 44+17.0=61.0. Sums check, on 1995-2010 averages (column identity inferred, since symbols are lost in the HTML). But Table 8 also has a human-capital version with far lower peaks: US about 43, EU-14 about 42, France about 40, UK about 35, Finland about 40. There Finland (-4.0) and Sweden (-8.8) are already past the peak. The quoted range hides this model uncertainty.",
+     "url": "https://www.federalreserve.gov/pubs/ifdp/2012/1048/ifdp1048.htm"
+    },
+    {
+     "ref": "labour_tax_headroom_advanced",
+     "verdict": "confirmed",
+     "reason": "Table 5, 2010 column: USA 27.9, EU-14 7.9, Germany 14.9, France 4.6, Spain 10.3, Sweden 3.3, Finland 1.6, UK 8.6. Capital taxes also match. These are gross of output: Table 6 (2010 not separately shown) has GDP losses at the labour-tax peak of 27% in the US, 17.5% in the EU-14 and 14% in France, which Pluto must apply together with the revenue gain. Denmark (0.3) is lower than the stated low.",
+     "url": "https://www.federalreserve.gov/pubs/ifdp/2012/1048/ifdp1048.htm"
+    },
+    {
+     "ref": "etr_capital_high_income",
+     "verdict": "confirmed",
+     "reason": "Text: from 36-38% to about 30% by 2018; US above 40% in the 1960s to 25% in 2018.",
+     "url": "https://appext.hks.harvard.edu/publications/getFile.aspx?Id=5234"
+    },
+    {
+     "ref": "etr_capital_developing",
+     "verdict": "confirmed",
+     "reason": "Text: from about 10% to 19% in 2018; excluding China from 10% (1989) to 14%. Large non-China and smaller countries also differ: smaller ones went from 9 to 14%. Using 14% for a typical developing country is right.",
+     "url": "https://appext.hks.harvard.edu/publications/getFile.aspx?Id=5234"
+    },
+    {
+     "ref": "etr_labour_global",
+     "verdict": "confirmed",
+     "reason": "Text: labour from 16% in the mid-1960s to 25% in the late 2010s; capital from 32% to 26%. The low of 0.16 is a historical value, not a low estimate for today, so do not use it as a lower bound. The global average is not valid for informal low-income economies.",
+     "url": "https://appext.hks.harvard.edu/publications/getFile.aspx?Id=5234"
+    },
+    {
+     "ref": "tax_mobilisation_large_episode_rate",
+     "verdict": "corrected",
+     "corrected_central": 0.5,
+     "corrected_low": 0.2,
+     "corrected_high": 0.5,
+     "reason": "The number is right (threshold of 0.5% of GDP a year or 1.5% over three years; ordinary rises 0.2 and 0.3) but the episode count is misread. The paper identifies 172 episodes across 136 countries in 2000-2015; 55 are only those where tax policy and administration reform played a crucial role. Read by automated extraction.",
+     "url": "https://www.imf.org/-/media/files/publications/wp/2018/wp18234.pdf.md"
+    },
+    {
+     "ref": "tax_episode_duration",
+     "verdict": "confirmed",
+     "reason": "Median 3 years, means 3.5 (resource-rich) and 3.4 (others); 16% lasted one year and 23% more than five. Read by automated extraction.",
+     "url": "https://www.imf.org/-/media/files/publications/wp/2018/wp18234.pdf.md"
+    },
+    {
+     "ref": "tax_episode_share_sustained",
+     "verdict": "confirmed",
+     "reason": "Paper: slightly less than one third sustained or increased, close to one third fell by up to a third of the gain, more than one third lost over a third. So 0.33 is marginally generous and 0.33 should not be the low bound; a little lower is reasonable.",
+     "url": "https://www.imf.org/-/media/files/publications/wp/2018/wp18234.pdf.md"
+    },
+    {
+     "ref": "tax_gain_cumulative_developing",
+     "verdict": "confirmed",
+     "reason": "Under 2% of GDP for countries with occasional increases and over 6% for those with four episodes. Definition caveat: these are medians of two groups by number of episodes, not a median and a maximum for all developing countries. 2.0 is an upper reading.",
+     "url": "https://www.imf.org/-/media/files/publications/dp/2025/english/btcgdea.pdf.md"
+    },
+    {
+     "ref": "tax_gain_10y_ambitious",
+     "verdict": "confirmed",
+     "reason": "IMF blog uses the wording ambitious but reasonable for 5 points over the next decade, conditional on strong administrative and policy reform. It is a 2019 aspiration, not evidence.",
+     "url": "https://www.imf.org/en/blogs/articles/2019/01/31/blog-mind-the-gap-in-sdg-financing"
+    },
+    {
+     "ref": "tax_gap_lidc",
+     "verdict": "confirmed",
+     "reason": "2025 paper: 4.9 average 2017-21 (4.5 with resource rents). 2023 note: potential 19.9 against observed 13.2, i.e. 6.7, rising to about 9 points with better institutions.",
+     "url": "https://www.imf.org/-/media/files/publications/dp/2025/english/btcgdea.pdf.md"
+    },
+    {
+     "ref": "tax_gap_eme",
+     "verdict": "confirmed",
+     "reason": "4.6, and 4.5 with resource-rent control; 2023 note gives potential 22.5 and effort 0.78, which implies about 4.95.",
+     "url": "https://www.imf.org/-/media/files/publications/dp/2025/english/btcgdea.pdf.md"
+    },
+    {
+     "ref": "vat_c_efficiency_lidc",
+     "verdict": "confirmed",
+     "reason": "0.27 in 2022 in the 2025 paper and 37% for 2020 in the 2023 note. Raising it to 0.40 adds about 2.3 points of GDP, stated as a 75% increase over 2022.",
+     "url": "https://www.imf.org/-/media/files/publications/dp/2025/english/btcgdea.pdf.md"
+    },
+    {
+     "ref": "vat_c_efficiency_eme",
+     "verdict": "confirmed",
+     "reason": "0.40 for emerging economies in 2022; bounds are judgement, as stated.",
+     "url": "https://www.imf.org/-/media/files/publications/dp/2025/english/btcgdea.pdf.md"
+    },
+    {
+     "ref": "vat_revenue_ratio_oecd",
+     "verdict": "confirmed",
+     "reason": "Annex Table 2.A.7: OECD average 0.58 in 2022, Mexico 0.33, New Zealand 0.96.",
+     "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2024/11/consumption-tax-trends-2024_57c7322a/dcd4dd36-en.pdf"
+    },
+    {
+     "ref": "vat_compliance_gap_region",
+     "verdict": "confirmed",
+     "reason": "Africa 41, Asia-Pacific 33, Europe 23, Middle East and Central Asia 34, Western Hemisphere about 33 (stated as stable over 2010-23, not a separate 2023 value). GDP terms 2.9, 2.2, 2.8, 2.8, 2.7 match. Read by automated extraction.",
+     "url": "https://www.imf.org/-/media/files/publications/tnm/2025/english/tnmea2025015.pdf.md"
+    },
+    {
+     "ref": "wealth_tax_yield_existing",
+     "verdict": "confirmed",
+     "reason": "Euronews/OECD: Spain 0.21% and Switzerland 1.16% of GDP in 2023. Colombia: El Tiempo, citing DIAN, gives COP 1.24 trillion for 2025, 0.067% of IMF nominal GDP. Central 0.2 is judgement.",
+     "url": "https://www.euronews.com/2025/09/29/wealth-taxes-in-europe-who-collects-them-and-how-much-do-they-raise"
+    },
+    {
+     "ref": "wealth_tax_global_billionaire_min",
+     "verdict": "confirmed",
+     "reason": "Report table: USD 193-242 billion, summarised as 200-250 billion a year; centi-millionaires add 100-140 billion. Never attribute a share to one country without its own billionaire wealth data.",
+     "url": "https://gabriel-zucman.eu/files/report-g20.pdf"
+    },
+    {
+     "ref": "wealth_tax_base_semi_elasticity",
+     "verdict": "corrected",
+     "corrected_central": -0.2,
+     "corrected_low": -0.43,
+     "corrected_high": -0.02,
+     "reason": "43% after 6 years, with 24% from mobility and 21% from house prices, is confirmed in the abstract. It is the wrong central value for a national tax: it is cross-canton and at least 45% of it is mobility and house-price capitalisation specific to that setting. The researcher's own caveat recommends -0.10 to -0.25, so the central should sit there. -0.2 is judgement, not sourced. The -0.02 end is confirmed in the abstract of Jakobsen et al.: about 2% fewer wealthy taxpayers per 1 pp, migration only.",
+     "url": "https://edoc.unibas.ch/90165/1/pol.20200258.pdf"
+    },
+    {
+     "ref": "wealth_tax_behavioural_loss_colombia",
+     "verdict": "confirmed",
+     "reason": "At most 20%, and 21% with the highest elasticity; main elasticity 2; recurrent yield 0 to 0.27% of GDP in 2002-2017. Note the 11.9% revenue-maximising rate uses the highest elasticity (4.41), not 2, and the authors expect the long-run rate to be well below it. 0.20 is an upper estimate for the short run, so it is a ceiling rather than a mean.",
+     "url": "https://eml.berkeley.edu/~saez/course/londono-wealth2018.pdf"
+    },
+    {
+     "ref": "property_tax_yield_current",
+     "verdict": "confirmed",
+     "reason": "About 0.15 low-income, 0.30 emerging, above 1.5 advanced in the 2025 paper; the 2023 note gives 0.25 and 0.6. The advanced-economy value must not serve as the upper uncertainty bound for emerging economies; 0.6 is the defensible high.",
+     "corrected_high": 0.6,
+     "url": "https://www.imf.org/-/media/files/publications/dp/2025/english/btcgdea.pdf.md"
+    },
+    {
+     "ref": "land_value_tax_yield_target",
+     "verdict": "confirmed",
+     "reason": "Article: middle-income average 0.4% and ambitious target 1%; high-income long-run goal 2-3%; Canada, UK and US above 3%. It describes property taxes, not a pure land value tax, so the parameter name overstates it.",
+     "url": "https://www.imf.org/external/pubs/ft/fandd/2013/12/norregaard.htm"
+    },
+    {
+     "ref": "land_value_to_gdp",
+     "verdict": "confirmed",
+     "reason": "249.6% is the paper's calibrated 2015 US land-to-GDP ratio; Denmark's municipal land tax averages 2.7% and yields just under 3% of tax. US-specific and model-calibrated, not a transferable value.",
+     "url": "https://repec.cepr.org/repec/cpr/ceprdp/DP16652.pdf"
+    },
+    {
+     "ref": "carbon_tax_yield",
+     "verdict": "confirmed",
+     "reason": "Text: between 1/2 and 3 percent of GDP for G20 countries at USD 50 a ton in 2030. Gross modelled revenue on domestic fuel combustion. Central 1.5 is judgement.",
+     "url": "https://sipotra.it/wp-content/uploads/2019/10/FISCAL-MONITOR-How-to-Mitigate-Climate-Change.pdf"
+    },
+    {
+     "ref": "carbon_emissions_response",
+     "verdict": "confirmed",
+     "reason": "Text: USD 25, 50 and 75 cut G20 emissions by 19, 29 and 35 percent, weighted by future emission shares.",
+     "url": "https://sipotra.it/wp-content/uploads/2019/10/FISCAL-MONITOR-How-to-Mitigate-Climate-Change.pdf"
+    },
+    {
+     "ref": "carbon_emissions_response_expost",
+     "verdict": "confirmed",
+     "reason": "Abstract: 5-21%, or 4-15% after correcting for publication bias; 483 effect sizes, 80 evaluations, 21 schemes. Significant reductions were found for 17 of the schemes, so the range excludes null results and leans optimistic.",
+     "url": "http://publications.pik-potsdam.de/pubman/faces/ViewItemOverviewPage.jsp?itemId=item_29901"
+    },
+    {
+     "ref": "carbon_pricing_coverage",
+     "verdict": "confirmed",
+     "reason": "Press release: just over 29% of global greenhouse gas emissions covered and more than USD 107 billion raised in 2025. I did not check the USD 21 average price or the Colombia and Sweden bounds.",
+     "url": "https://www.worldbank.org/en/news/press-release/2026/05/19/direct-carbon-pricing-covers-nearly-one-third-of-global-emissions"
+    },
+    {
+     "ref": "top_income_tax_yield_usa",
+     "verdict": "confirmed",
+     "reason": "A search extract of the CBO page repeats USD 222.9 billion over 2019-2028 for +1 pp in the top four brackets, with its annual path. The page itself is blocked (403), and I did not see the 123 figure. Outdated: CBO published new options in December 2026 for 2027-2036, which should replace it.",
+     "url": "https://www.cbo.gov/budget-options/2018/54787"
+    },
+    {
+     "ref": "natural_resource_revenue_share",
+     "verdict": "confirmed",
+     "reason": "Note gives about 22% for low-income and 27% for emerging economies as group averages. A 1-point rise in resource revenue goes with about a 1-point fall in other taxes, so the model must not add them as independent. Do not apply to non-producers such as Haiti or Bangladesh.",
+     "url": "https://www.imf.org/-/media/files/publications/sdn/2023/english/sdnea2023006.pdf.md"
+    },
+    {
+     "ref": "rate_per_pp_deficit_ae",
+     "verdict": "confirmed",
+     "reason": "Laubach's conclusion says about 25 bp per point of projected deficit. The 2025 IMF update has 22 bp for the 10-year yield (range 16-26) for the overall balance and about 27 bp (19-31) for the primary balance.",
+     "url": "https://www.federalreserve.gov/pubs/feds/2003/200312/200312pap.pdf"
+    },
+    {
+     "ref": "rate_per_pp_debt_ae",
+     "verdict": "confirmed",
+     "reason": "Laubach: about 4 bp in the conclusion, with one conservative specification at 2.1. IMF 2025: 2.7 bp for the 10-year yield, range 1.7-2.8. Central 3 is slightly above the most recent estimate.",
+     "url": "https://www.imf.org/-/media/files/publications/wp/2025/english/wpiea2025142-source-pdf.pdf.md"
+    },
+    {
+     "ref": "rate_per_pp_debt_literature_range",
+     "verdict": "confirmed",
+     "reason": "Survey text: 30-60 bp per 1% of GDP deficit and 2-7 bp per point of debt; elsewhere it gives 10-60 and 3-7 bp.",
+     "url": "https://www.imf.org/external/pubs/ft/wp/2010/wp10184.pdf"
+    },
+    {
+     "ref": "rate_per_pp_deficit_panel_ae_em",
+     "verdict": "confirmed",
+     "reason": "17 bp for the overall deficit, about 20 bp for the expected deficit, about 30-34 bp with real yields; about 5 bp per point of debt (3 to 7 by sample period).",
+     "url": "https://www.imf.org/external/pubs/ft/wp/2010/wp10184.pdf"
+    },
+    {
+     "ref": "rate_addon_initial_deficit_gt2",
+     "verdict": "confirmed",
+     "reason": "Text: a prior deficit above 2% of GDP adds 14 bp per point of larger deficit.",
+     "url": "https://www.imf.org/external/pubs/ft/wp/2010/wp10184.pdf"
+    },
+    {
+     "ref": "rate_addon_debt_gt60",
+     "verdict": "unverifiable",
+     "reason": "The paper does state that high initial public debt sharpens the yield response, but my extract cut off before the number, so I did not see the 6 bp figure or the 60% cut-off myself.",
+     "url": "https://www.imf.org/external/pubs/ft/wp/2010/wp10184.pdf"
+    },
+    {
+     "ref": "rate_addon_weak_institutions",
+     "verdict": "confirmed",
+     "reason": "Text: about 10 bp higher with weaker institutions and higher political risk (ICRG).",
+     "url": "https://www.imf.org/external/pubs/ft/wp/2010/wp10184.pdf"
+    },
+    {
+     "ref": "rate_per_pp_deficit_low_saving_max",
+     "verdict": "confirmed",
+     "reason": "Text: by as much as 50 bp per point of deficit for low saving ratios. It is a ceiling, so 50 should be the high bound and not the central value.",
+     "corrected_central": 30,
+     "corrected_low": 20,
+     "corrected_high": 50,
+     "url": "https://www.imf.org/external/pubs/ft/wp/2010/wp10184.pdf"
+    },
+    {
+     "ref": "em_spread_semi_elasticity_debt",
+     "verdict": "confirmed",
+     "reason": "Coefficient 0.008 (s.e. 0.003), Table 3 column 8, 79 EMDEs, 2001-2021, EMBIG spreads; mean log spread 5.735. The paper is about ESG factors, so debt is only a control variable, not an identified effect.",
+     "url": "https://www.imf.org/-/media/files/publications/wp/2025/english/wpiea2025073-print-pdf.pdf.md"
+    },
+    {
+     "ref": "em_debt_nonlinearity_threshold",
+     "verdict": "confirmed",
+     "reason": "IMF page: sensitivity of spreads to debt sustainability doubles as public debt rises above 45% of GDP. It is the sensitivity to the sustainability gap that doubles, not the effect of debt itself.",
+     "url": "https://www.imf.org/en/publications/wp/issues/2016/12/31/the-impact-of-debt-sustainability-and-the-level-of-debt-on-emerging-markets-spreads-40500"
+    },
+    {
+     "ref": "r_minus_g_ae",
+     "verdict": "confirmed",
+     "reason": "Means -3.1 (post-WWII), 0.1 (post-1980), 0.5 (2009-18, median 0.0, s.d. 3.8); full sample -2.4. Placing the central at the high end leaves no upside range: with s.d. 3.8-9.1 the high bound should exceed 0.5.",
+     "url": "https://www.imf.org/-/media/files/publications/wp/2020/english/wpiea2020052-print-pdf.pdf.md"
+    },
+    {
+     "ref": "r_minus_g_em",
+     "verdict": "confirmed",
+     "reason": "Means -7.6, -5.5, -2.9 (median -2.2, s.d. 7.4); full sample -6.6. Pre-default differentials are not significantly different from normal times, as claimed.",
+     "url": "https://www.imf.org/-/media/files/publications/wp/2020/english/wpiea2020052-print-pdf.pdf.md"
+    },
+    {
+     "ref": "r_minus_g_lidc_contribution_2025",
+     "verdict": "confirmed",
+     "reason": "Text gives about 4 points; footnote 12 gives about 3 points without Sudan and Zimbabwe, called more representative. Group debt 48.2% of GDP. Note the actual ratio fell only about 2 points.",
+     "url": "https://www.imf.org/-/media/files/publications/fiscal-monitor/2026/april/english/ch1.pdf"
+    },
+    {
+     "ref": "debt_intolerance_external_threshold",
+     "verdict": "confirmed",
+     "reason": "Document: 35% external debt-to-GNP is reasonable for developing countries as a whole and much lower for some with poor histories; about half of middle-income defaults since 1970 were below 60% and fewer than 17% above 100%. The 15% low bound was not seen in this file.",
+     "url": "https://mpra.ub.uni-muenchen.de/45219/1/MPRA_paper_13398.pdf"
+    },
+    {
+     "ref": "venezuela_default_count",
+     "verdict": "confirmed",
+     "reason": "Slides: Venezuela, post-1800 record holder in the sample, defaulted on external debt nine times. The later default is documented in the November 2026 government plan (since 2017), so 10 is right for today.",
+     "corrected_central": 10,
+     "url": "https://mpra.ub.uni-muenchen.de/45219/1/MPRA_paper_13398.pdf"
+    },
+    {
+     "ref": "default_output_cost_impact",
+     "verdict": "confirmed",
+     "reason": "Text: 2.8% on impact, 116 defaults since 1970. Survey table values 2.6, 5.6 and not significant match.",
+     "url": "https://www.wiwi.uni-bonn.de/bgsepapers/old%20series/bonedp/bgse01_2016.pdf"
+    },
+    {
+     "ref": "default_output_cost_peak",
+     "verdict": "confirmed",
+     "reason": "Text: peaks at 4.8% after about five years, recovering to around 1.7% by year ten and not significant then.",
+     "url": "https://www.wiwi.uni-bonn.de/bgsepapers/old%20series/bonedp/bgse01_2016.pdf"
+    },
+    {
+     "ref": "default_output_cost_with_banking_crisis",
+     "verdict": "confirmed",
+     "reason": "Text: GDP drops 9.5% after the first three years when followed by a systemic banking crisis. The 10.5 high mixes in a per-year measure from another paper, so it is not a comparable bound.",
+     "url": "https://www.wiwi.uni-bonn.de/bgsepapers/old%20series/bonedp/bgse01_2016.pdf"
+    },
+    {
+     "ref": "debt_crisis_annual_loss_prolonged",
+     "verdict": "confirmed",
+     "reason": "Text: median losses per year of 5 1/4% on Measure 1 and 10 1/2% on Measure 2; crises last over ten years on average. A matched-country measure in the same paper has a median of only 4.4% (Measure 3, average 12.2%), so the low bound should be about 4.4 rather than equal to the central.",
+     "corrected_low": 4.4,
+     "url": "https://www.bankofengland.co.uk/-/media/boe/files/working-paper/2009/output-costs-of-sovereign-crises-some-emperical-estimates"
+    },
+    {
+     "ref": "default_per_capita_cost_10y",
+     "verdict": "confirmed",
+     "reason": "Abstract text returned by search: cumulative 8.5% within three years and nearly 20% below peers after a decade; 221 episodes, 1815-2020. An earlier World Bank version with 131 defaults gave nearly 17%. The 8.5 low is a three-year figure, not a ten-year lower bound; 17 is the better low. Full PDF not opened.",
+     "corrected_low": 17,
+     "url": "https://www.nber.org/papers/w32600"
+    },
+    {
+     "ref": "seigniorage_max_cross_country",
+     "verdict": "confirmed",
+     "reason": "I read the equation 0.806 + 9.563x - 4.691x^2 and recomputed the peak: 5.68% of GDP at x=1.019. The quadratic term has t=1.31. The text lists Israel, Chile, Argentina, Malta and Nicaragua above 6%.",
+     "url": "https://www.imf.org/external/pubs/ft/wp/2002/wp02197.pdf"
+    },
+    {
+     "ref": "seigniorage_maximising_inflation",
+     "verdict": "confirmed",
+     "reason": "Text: maximised when inflation reaches 174 percent; my recomputation gives 177%. The authors say the Laffer curve is significant only for high-inflation countries and episodes.",
+     "url": "https://www.imf.org/external/pubs/ft/wp/2002/wp02197.pdf"
+    },
+    {
+     "ref": "money_demand_semi_elasticity",
+     "verdict": "unverifiable",
+     "reason": "Arithmetic is right (1/ln 2.74 is about 1), but no source reports it, and it assumes a pure Cagan form that the paper's quadratic with an intercept does not impose. Label as a derived assumption.",
+     "url": "https://www.imf.org/external/pubs/ft/wp/2002/wp02197.pdf"
+    },
+    {
+     "ref": "seigniorage_venezuela_2017_peak",
+     "verdict": "confirmed",
+     "reason": "Rodriguez: 11.4% of GDP at the 2017 peak, 28.5% of public spending. A search extract attributes to ECLAC monetary financing (seigniorage plus inflation tax) averaging more than 20% of GDP in 2016-18, so the peak is definition-dependent and 11.4 is not an upper bound.",
+     "url": "https://franciscorodriguez.net/2022/02/17/the-end-of-venezuelas-hyperinflation/"
+    },
+    {
+     "ref": "seigniorage_pass_through_high_inflation",
+     "verdict": "confirmed",
+     "reason": "Text: a 10-point fiscal worsening gives 6.27 points in high-inflation periods and 4.2 points in high-inflation countries; small and insignificant in low-inflation years.",
+     "url": "https://www.imf.org/external/pubs/ft/wp/2002/wp02197.pdf"
+    },
+    {
+     "ref": "inflation_per_pp_deficit_em",
+     "verdict": "corrected",
+     "corrected_central": 2.25,
+     "corrected_low": 0,
+     "corrected_high": 8.75,
+     "reason": "I rendered the scanned page at high resolution: the fraction is 2 1/4, not 2 1/2. 8 3/4 for all developing countries is right. The same paper's log specification gives an effect about five times smaller for the developing group (1.83 percent), so the 8.75 high is specification-dependent.",
+     "url": "https://www.imf.org/external/pubs/ft/wp/2003/wp0365.pdf"
+    },
+    {
+     "ref": "inflation_per_pp_deficit_high_inflation",
+     "verdict": "corrected",
+     "corrected_central": 4.2,
+     "corrected_low": 1.8,
+     "corrected_high": 8.75,
+     "reason": "The primary source, which I opened, says 4.2 percent in high-inflation countries; no second-hand fraction is needed. Catao and Terrones get 4.05 for their high-inflation group in the comparable specification. The unit is a percent change of the inflation rate, so it must not be bounded by 2.5 and 8.75, which are percentage points under another specification. Low 1.8 is the developing-group log estimate; 8.75 is retained only as a placeholder in a different unit and should be dropped.",
+     "url": "https://www.imf.org/external/pubs/ft/wp/2002/wp02197.pdf"
+    },
+    {
+     "ref": "high_inflation_regime_threshold",
+     "verdict": "confirmed",
+     "reason": "The paper's high-inflation classification and the -1.6% versus +1.4% per capita growth figures are confirmed; the text calls these very high inflation episodes. It is a definition, not an estimated break.",
+     "url": "https://www.imf.org/external/pubs/ft/wp/2002/wp02197.pdf"
+    },
+    {
+     "ref": "growth_drag_high_inflation",
+     "verdict": "confirmed",
+     "reason": "-1.6% against +1.4% confirmed, so -3.0 by subtraction. Recomputing the 40% inflation case gives -1.23. Raw averages with reverse causality; prefer the Khan-Senhadji slope in the model.",
+     "url": "https://www.imf.org/external/pubs/ft/wp/2002/wp02197.pdf"
+    },
+    {
+     "ref": "inflation_growth_threshold_developing",
+     "verdict": "corrected",
+     "corrected_central": 11,
+     "corrected_low": 1,
+     "corrected_high": 19,
+     "reason": "11% (five-year averages), 12% (yearly) and 7-11% are right, but the 90% confidence region for developing countries in five-year data is 1 to 19%. The 7-12 range is only the spread of point estimates and understates uncertainty.",
+     "url": "https://www.imf.org/external/pubs/ft/wp/2000/wp00110.pdf"
+    },
+    {
+     "ref": "inflation_growth_slope_developing",
+     "verdict": "confirmed",
+     "reason": "Table 2: magnitude 0.00952, t 6.60 for developing; 0.03779 industrial; 0.00126 (t 1.54) below the threshold. Two standard errors is 0.0029. Cost at 40% is 1.2 points and at 100% is 2.1 points: both recomputed.",
+     "url": "https://www.imf.org/external/pubs/ft/wp/2000/wp00110.pdf"
+    },
+    {
+     "ref": "multiplier_high_income",
+     "verdict": "confirmed",
+     "reason": "Text: 0.37 on impact, 0.80 long run. Sample-robustness figures in the paper include 0.85 long run.",
+     "url": "https://www.imf.org/external/pubs/ft/wp/2011/wp1152.pdf"
+    },
+    {
+     "ref": "multiplier_developing",
+     "verdict": "confirmed",
+     "reason": "Text: cumulative long-run multiplier 0.18. A robustness figure in the same paper shows 0.53 long run and -0.09 on impact, so a high bound of 0.18 is too tight; use about 0.5. I did not see the -0.21 impact value in my extract.",
+     "corrected_high": 0.53,
+     "url": "https://www.imf.org/external/pubs/ft/wp/2011/wp1152.pdf"
+    },
+    {
+     "ref": "multiplier_high_debt",
+     "verdict": "confirmed",
+     "reason": "Text: impact very close to zero and long run -2.3; it stays negative at 60 or 70% thresholds and becomes positive at lower ones. Zero as base case and -2.3 only as stress is right.",
+     "url": "https://www.imf.org/external/pubs/ft/wp/2011/wp1152.pdf"
+    },
+    {
+     "ref": "multiplier_fixed_exchange_rate",
+     "verdict": "confirmed",
+     "reason": "Text: 0.09 on impact, rising to 1.5; negative on impact and insignificant in the long run under flexible rates.",
+     "url": "https://www.imf.org/external/pubs/ft/wp/2011/wp1152.pdf"
+    },
+    {
+     "ref": "multiplier_cash_transfer_local",
+     "verdict": "confirmed",
+     "reason": "I opened the San Francisco Fed paper: baseline local output multiplier 1.08 for Malawi, with the aggregate multiplier below the local one and convergence as programmes scale. The published Econometrica version of the Kenya study reports 2.5 (search extract). Central 1.5 remains judgement; not valid for a tax-financed national UBI.",
+     "url": "https://www.frbsf.org/wp-content/uploads/wp2026-22.pdf"
+    },
+    {
+     "ref": "COL:tax_revenue_gdp",
+     "verdict": "confirmed",
+     "reason": "Table 1: 20.4 (2025p), 19.8 (2024), 22.0 (2023), 15.7 (2000). I also checked every other OECD member row (AUS, CAN, FIN, FRA, DEU, JPN, KOR, NZL, NOR, ESP, SWE, CHE, GBR, USA) and all match.",
+     "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-sub-issues/global-tax-revenues/revenue-statistics-highlights-brochure.pdf"
+    },
+    {
+     "ref": "USA:tax_revenue_gdp",
+     "verdict": "confirmed",
+     "reason": "26.2 (2025p), 25.5 (2024).",
+     "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-sub-issues/global-tax-revenues/revenue-statistics-highlights-brochure.pdf"
+    },
+    {
+     "ref": "CHN:tax_revenue_gdp",
+     "verdict": "confirmed",
+     "reason": "19.5% in 2024, 20.4% in 2023, peak 21.7% in 2019. It includes social security contributions, which are 33.5% of the total (6.54% of GDP), so it is not comparable with a tax-only series.",
+     "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/06/revenue-statistics-in-asia-and-the-pacific-2026-country-notes_8e56ef29/china_3f3f3164/b5ae69c7-en.pdf"
+    },
+    {
+     "ref": "IDN:tax_revenue_gdp",
+     "verdict": "confirmed",
+     "reason": "11.8% in 2024 and 12.2% in 2007; range 10.1 to 13.0.",
+     "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/06/revenue-statistics-in-asia-and-the-pacific-2026-country-notes_8e56ef29/indonesia_a1850c71/915ffa9d-en.pdf"
+    },
+    {
+     "ref": "BGD:tax_revenue_gdp",
+     "verdict": "confirmed",
+     "reason": "I opened the full report: 6.7% in 2024, lowest in the region (7.2% in 2023). Can now be marked as seen in source.",
+     "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/06/revenue-statistics-in-asia-and-the-pacific-2026_b64dfc3a/065aa566-en.pdf"
+    },
+    {
+     "ref": "SGP:tax_revenue_gdp",
+     "verdict": "confirmed",
+     "reason": "Full report table: 13.4% in 2024. Its notes say provident funds are not treated as social security contributions, so CPF savings are excluded, as expected.",
+     "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/06/revenue-statistics-in-asia-and-the-pacific-2026_b64dfc3a/065aa566-en.pdf"
+    },
+    {
+     "ref": "BRA:tax_revenue_gdp",
+     "verdict": "confirmed",
+     "reason": "33.7% on the slides for 2024, against a regional average of 21.7%.",
+     "url": "https://www.cepal.org/sites/default/files/presentations/03_01-ocde-nieto-y-pick.pdf"
+    },
+    {
+     "ref": "NGA:tax_revenue_gdp",
+     "verdict": "confirmed",
+     "reason": "8.2% for 2023, up from 7.9% in 2022. Outdated and on an older GDP base: the rebasing raised 2024 GDP by about a third. I could not open the 2026 edition, so treat the about 10.9 for 2024 as unverified. Do not divide it into rebased WEO GDP.",
+     "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2025/11/revenue-statistics-in-africa-2025-country-notes_ee0ba7f7/nigeria_798060d4/fc80552b-en.pdf"
+    },
+    {
+     "ref": "IND:tax_revenue_gdp",
+     "verdict": "confirmed",
+     "reason": "EY: combined 18.5% in FY2024, centre 11.7 and states 6.8. Secondary source; excludes social contributions as far as stated, so understated against OECD definitions.",
+     "url": "https://www.ey.com/en_in/insights/tax/economy-watch/sustaining-india-s-long-term-growth-role-of-government-finances"
+    },
+    {
+     "ref": "HTI:tax_revenue_gdp",
+     "verdict": "corrected",
+     "corrected_central": 4.6,
+     "corrected_low": 4.1,
+     "corrected_high": 4.8,
+     "reason": "The May 2026 report (CR 26/107) supersedes it. FY2025 outturn is 4.8 for domestic revenue, of which domestic taxes 2.9 plus customs 1.7 = 4.6 actual taxes. FY2026 projection: domestic revenue 4.3, taxes 2.7 + 1.4 = 4.1. 4.7 was neither the tax figure nor the latest outturn.",
+     "url": "https://www.imf.org/-/media/files/publications/cr/2026/english/1htiea2026001.pdf"
+    },
+    {
+     "ref": "VEN:tax_revenue_gdp",
+     "verdict": "confirmed",
+     "reason": "Table recomputed for 2025: VAT 4.0, income tax 1.8, import duties 2.1, transactions tax 0.2, other non-hydrocarbon tax 1.6, hydrocarbon sector tax 1.5 = 11.2. Government figure; total revenue of 22.4 in that plan conflicts with 16.5 in the IMF WEO although GDP is similar (98.1 against 101.5 billion), so an IMF-consistent tax ratio would probably be lower.",
+     "url": "https://www.mppef.gob.ve/wp-content/uploads/2026/11/Plan-Venezuela-Renace-vEN.pdf"
+    },
+    {
+     "ref": "COL:vat_rate",
+     "verdict": "confirmed",
+     "reason": "PwC, reviewed 21 July 2026: 19. I checked the PwC entries for IND, CHN, VEN, NGA, IDN, BGD, AUS, DEU, FRA, ESP, NOR, FIN, SWE, GBR, CHE, JPN, KOR, SGP, NZL and CAN too and all match. The US is listed as NA, not 0.",
+     "url": "https://taxsummaries.pwc.com/quick-charts/value-added-tax-vat-rates"
+    },
+    {
+     "ref": "CAN:vat_rate",
+     "verdict": "corrected",
+     "corrected_central": 12,
+     "corrected_low": 5,
+     "corrected_high": 15,
+     "reason": "5% is only the federal GST. PwC lists combined federal and provincial rates of 5% to 15%. Using 5% as the country rate would put Canada at the low end of the initial-rate multiplier and underestimate its consumption tax yield. The 12 is my judgement of a typical combined rate, not a sourced average. Keep 5 only if paired with the federal-only VRR of 0.50.",
+     "url": "https://taxsummaries.pwc.com/quick-charts/value-added-tax-vat-rates"
+    },
+    {
+     "ref": "HTI:vat_rate",
+     "verdict": "confirmed",
+     "reason": "Several secondary tax sites agree on a 10% TCA kept in the new tax code in force 1 October 2026. The decree itself was not opened.",
+     "url": "https://lookuptax.com/tax-changes/haiti/code-fiscal-decree-2026-tca"
+    },
+    {
+     "ref": "COL:vat_c_efficiency",
+     "verdict": "confirmed",
+     "reason": "VRR 0.40 in 2022, 0.34 in 2020, 0.49 in 2011. I also checked all other listed VRR values (AUS, CAN, FIN, FRA, DEU, JPN, KOR, NZL, NOR, ESP, SWE, CHE, GBR) against the table and all match.",
+     "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2024/11/consumption-tax-trends-2024_57c7322a/dcd4dd36-en.pdf"
+    },
+    {
+     "ref": "COL:wealth_tax_yield_gdp",
+     "verdict": "confirmed",
+     "reason": "DIAN data in El Tiempo: COP 1.47 trillion in 2024 and 1.24 trillion in 2025. Over IMF nominal GDP: 0.086% and 0.067%. A bill to abolish the tax was under debate in late 2026, so do not project it as permanent.",
+     "url": "https://www.eltiempo.com/economia/sectores/ante-anuncio-del-gobierno-de-eliminar-el-impuesto-al-patrimonio-quienes-se-benefician-y-que-pasara-con-el-recaudo-en-colombia-3577750"
+    },
+    {
+     "ref": "CHE:wealth_tax_yield_gdp",
+     "verdict": "confirmed",
+     "reason": "1.16% of GDP and 4.3% of total tax in 2023.",
+     "url": "https://www.euronews.com/2025/09/29/wealth-taxes-in-europe-who-collects-them-and-how-much-do-they-raise"
+    },
+    {
+     "ref": "NOR:wealth_tax_yield_gdp",
+     "verdict": "confirmed",
+     "reason": "Ministry: about NOK 32.9 billion estimated for 2024 and 15.2% of taxpayers. Over WEO GDP of 5,382 billion this is 0.61%. Consistent with 1.5% of total tax in the OECD data.",
+     "url": "https://www.regjeringen.no/en/documents/prop.-1-ls-20242025/id3057469/?ch=2"
+    },
+    {
+     "ref": "CHN:etr_capital",
+     "verdict": "confirmed",
+     "reason": "Text: from 5% to 25%. Brazil 10 to 27%, India 6 to 12% and Indonesia 10 to 15% also match the text.",
+     "url": "https://appext.hks.harvard.edu/publications/getFile.aspx?Id=5234"
+    },
+    {
+     "ref": "COL:resource_revenue_gdp",
+     "verdict": "confirmed",
+     "reason": "CARF Table 1, 2025: oil tax 0.2 and Ecopetrol 0.4 of GDP; 2026: 0.1 and 0.2. Central government only: regional royalties are excluded, so this understates general government oil income, which matters because WEO revenue is general government.",
+     "url": "https://www.carf.gov.co/documents/d/guest/documento-tecnico-carf-mfmp-2026?download=true"
+    },
+    {
+     "ref": "VEN:resource_revenue_gdp",
+     "verdict": "confirmed",
+     "reason": "Plan: hydrocarbon revenue 11.4% = royalties 7.1 + sector tax 1.5 + non-tax 2.8. It is before hydrocarbon subsidies of 5.1% of GDP borne by PDVSA, so it is gross.",
+     "url": "https://www.mppef.gob.ve/wp-content/uploads/2026/11/Plan-Venezuela-Renace-vEN.pdf"
+    },
+    {
+     "ref": "NOR:resource_revenue_gdp",
+     "verdict": "confirmed",
+     "reason": "Source: NOK 777 billion in 2026, 113 billion more than 2025, so 664 billion in 2025; over 5,511 billion that is 12.0%. The same page expects NOK 568 billion in 2027, so 2026 should not be extrapolated.",
+     "url": "https://www.norskpetroleum.no/en/economy/governments-revenues"
+    },
+    {
+     "ref": "COL:interest_gdp",
+     "verdict": "confirmed",
+     "reason": "Recomputed from the IMF API: 3.84 (2024), 2.29 (2025), 3.47 (2026), 4.09 (2027). The other country interest_gdp values also reproduce to two decimals. Cross-check: CARF shows central government interest of 2.8% of GDP in 2025 and 3.2% in 2026, so the WEO 2025 dip to 2.29 is understated; prefer about 3 as the starting point.",
+     "url": "https://api.imf.org/external/sdmx/2.1/data/IMF.RES,WEO/COL.GGXCNL_NGDP+GGXONLB_NGDP.A"
+    },
+    {
+     "ref": "VEN:interest_gdp",
+     "verdict": "confirmed",
+     "reason": "WEO overall and primary balances are equal in 2024 and 2025, hence 0.00. The government plan confirms USD 45.9 billion of past-due interest on Eurobonds. Zero is a cash artefact of default, so do not use it as a rate.",
+     "url": "https://api.imf.org/external/sdmx/2.1/data/IMF.RES,WEO/VEN.GGXCNL_NGDP+GGXONLB_NGDP.A"
+    },
+    {
+     "ref": "BRA:interest_gdp",
+     "verdict": "confirmed",
+     "reason": "Recomputed: 5.96 (2024), 7.29 (2025), 7.78 (2026), 7.52 (2027).",
+     "url": "https://api.imf.org/external/sdmx/2.1/data/IMF.RES,WEO/BRA.GGXCNL_NGDP+GGXONLB_NGDP.A"
+    },
+    {
+     "ref": "HTI:interest_gdp",
+     "verdict": "confirmed",
+     "reason": "Recomputed 0.24 for 2026 and 0.29 for 2025; staff report shows 0.3 in both years.",
+     "url": "https://api.imf.org/external/sdmx/2.1/data/IMF.RES,WEO/HTI.GGXCNL_NGDP+GGXONLB_NGDP.A"
+    },
+    {
+     "ref": "USA:interest_gdp_gross",
+     "verdict": "confirmed",
+     "reason": "Recomputed from OECD data: 4.84 (2025), 4.85 (2026), 5.24 (2027); net 3.86. All other listed gross values reproduce too.",
+     "url": "https://sdmx.oecd.org/public/rest/data/OECD.ECO.MAD,DSD_EO@DF_EO,/USA.GGINTP+GDP.A?startPeriod=2023"
+    },
+    {
+     "ref": "JPN:interest_gdp_gross",
+     "verdict": "confirmed",
+     "reason": "Recomputed: 1.33, 1.70, 2.27 for 2025-27.",
+     "url": "https://sdmx.oecd.org/public/rest/data/OECD.ECO.MAD,DSD_EO@DF_EO,/JPN.GGINTP+GDP.A?startPeriod=2023"
+    },
+    {
+     "ref": "FRA:interest_gdp",
+     "verdict": "confirmed",
+     "reason": "2.46 reproduces, but it exceeds the OECD gross figure of 2.42 and OECD net of 2.32. Net cannot exceed gross, so this is a vintage or projection difference between IMF and OECD; do not derive asset income by subtracting the two sources.",
+     "url": "https://api.imf.org/external/sdmx/2.1/data/IMF.RES,WEO/FRA.GGXCNL_NGDP+GGXONLB_NGDP.A"
+    },
+    {
+     "ref": "SGP:interest_gdp",
+     "verdict": "confirmed",
+     "reason": "World Bank value for 2024 is SGD 642.9 million. Economically misleading against gross debt of about 166% of GDP, as already noted; do not derive an effective interest rate from it.",
+     "url": "https://api.worldbank.org/v2/country/SGP/indicator/GC.XPN.INTP.CN?format=json"
+    },
+    {
+     "ref": "USA:sovereign_yield_10y",
+     "verdict": "confirmed",
+     "reason": "FRED DGS10: 4.88 on 2026-12-11, after 5.01 on 7 and 8 December.",
+     "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10"
+    },
+    {
+     "ref": "COL:sovereign_yield_10y",
+     "verdict": "confirmed",
+     "reason": "Page shows 13.207 stamped 14/12. I checked every other yield in the list on the same page (including BRA 14.400, NGA 16.526, IDN 7.977, IND 7.192, JPN 2.556, GBR 4.985) and all match. Nominal local-currency yields: subtract expected inflation before comparing countries.",
+     "url": "https://www.investing.com/rates-bonds/world-government-bonds"
+    },
+    {
+     "ref": "VEN:gdp_usd_bn",
+     "verdict": "confirmed",
+     "reason": "WEO: 101.5 (2025), 124.2 (2026). Government plan: 98.1 for 2025.",
+     "url": "https://api.imf.org/external/sdmx/2.1/data/IMF.RES,WEO/VEN.NGDPD.A"
+    },
+    {
+     "ref": "VEN:revenue_gdp",
+     "verdict": "confirmed",
+     "reason": "WEO 16.53 for 2025; plan 22.4 for central government. The gap of about 6 points is unexplained, as a narrower perimeter should not have higher revenue. Run both as scenarios, and do not mix IMF revenue with the plan's oil revenue of 11.4.",
+     "url": "https://api.imf.org/external/sdmx/2.1/data/IMF.RES,WEO/VEN.GGR_NGDP.A"
+    },
+    {
+     "ref": "VEN:debt_gdp",
+     "verdict": "corrected",
+     "corrected_central": 206,
+     "corrected_low": 200,
+     "corrected_high": 242,
+     "reason": "242% (USD 237.5 billion over 98.1) is correctly quoted, but it covers all public sector liabilities including PDVSA and about USD 35 billion owed inside the public sector. The plan's table marks certificates of investment (3.5), pagares (25.3) and pensions (6.2) as intra-public. Consolidated debt to third parties is about USD 202.5 billion, i.e. 206% of plan GDP or 200% of WEO 2025 GDP. Use that for Pluto and keep 242 as the gross figure. WEO gives no debt ratio.",
+     "url": "https://www.mppef.gob.ve/wp-content/uploads/2026/11/Plan-Venezuela-Renace-vEN.pdf"
+    },
+    {
+     "ref": "VEN:inflation",
+     "verdict": "confirmed",
+     "reason": "WEO: 467.86 average and 336.7 end-period for 2026; 252.0 average and 475.3 end-period for 2025; 174.7 for 2027.",
+     "url": "https://api.imf.org/external/sdmx/2.1/data/IMF.RES,WEO/VEN.PCPIPCH+PCPIEPCH.A"
+    },
+    {
+     "ref": "VEN:fiscal_balance_gdp",
+     "verdict": "confirmed",
+     "reason": "WEO -4.53 for 2025. The plan's -4.0 is a primary balance of government plus PDVSA; the central government alone is reported in primary surplus of 1.3%.",
+     "url": "https://api.imf.org/external/sdmx/2.1/data/IMF.RES,WEO/VEN.GGXCNL_NGDP.A"
+    },
+    {
+     "ref": "VEN:poverty_rate",
+     "verdict": "confirmed",
+     "reason": "Chart labels: persons 76.5 total and 38.5 extreme in 2025; households 68.5 and 31.7. 2024 persons 80.2.",
+     "url": "https://elucabista.com/wp-content/uploads/2023/01/ENCOVI-2025_presentacion_UCAB-07-05-2026.pdf"
+    },
+    {
+     "ref": "VEN:gini",
+     "verdict": "confirmed",
+     "reason": "Labels .459 for 2025 and .539 for 2024; the slide states an 8-point fall in one year. Such a large one-year drop is suspicious and may reflect sampling or reporting, so use a 0.46-0.54 range.",
+     "url": "https://elucabista.com/wp-content/uploads/2023/01/ENCOVI-2025_presentacion_UCAB-07-05-2026.pdf"
+    },
+    {
+     "ref": "VEN:mean_income_pc_month",
+     "verdict": "confirmed",
+     "reason": "The ten decile means sum to 1,417.4, so 141.7. Derived, not published.",
+     "url": "https://elucabista.com/wp-content/uploads/2023/01/ENCOVI-2025_presentacion_UCAB-07-05-2026.pdf"
+    },
+    {
+     "ref": "VEN:income_decile_1",
+     "verdict": "confirmed",
+     "reason": "18.1 in 2025. I checked all ten: 18.1, 37.6, 53.4, 69.4, 88.5, 109.1, 138.2, 181.3, 247.3, 474.5 are the 2025 bars; the paired lower bars are 2023, consistent with the slide's stated growth of over 50%. Shares recompute correctly.",
+     "url": "https://elucabista.com/wp-content/uploads/2023/01/ENCOVI-2025_presentacion_UCAB-07-05-2026.pdf"
+    },
+    {
+     "ref": "HTI:gdp_usd_bn",
+     "verdict": "confirmed",
+     "reason": "WEO: 19.6 (2023), 32.1 (2025), 39.4 (2026), while the IMF report shows real GDP falling 1.9, 4.2, 2.7 and 1.7% in FY2023-26. The exchange-rate artefact warning is right.",
+     "url": "https://api.imf.org/external/sdmx/2.1/data/IMF.RES,WEO/HTI.NGDPD.A"
+    },
+    {
+     "ref": "HTI:revenue_gdp",
+     "verdict": "confirmed",
+     "reason": "WEO 4.99 for 2026; staff report 5.1 including grants and 4.3 domestic. FY2024 is inflated by a 6.2% of GDP capital transfer.",
+     "url": "https://api.imf.org/external/sdmx/2.1/data/IMF.RES,WEO/HTI.GGR_NGDP.A"
+    },
+    {
+     "ref": "HTI:debt_gdp",
+     "verdict": "confirmed",
+     "reason": "WEO 10.54 for 2026, 27.9 in 2023. The staff report attributes the fall to nominal GDP growth rather than lower debt.",
+     "url": "https://api.imf.org/external/sdmx/2.1/data/IMF.RES,WEO/HTI.GGXWDG_NGDP.A"
+    },
+    {
+     "ref": "HTI:inflation",
+     "verdict": "confirmed",
+     "reason": "WEO 21.52 average and 16.0 end-period for 2026. The May 2026 staff report had 23.5 and 22.0.",
+     "url": "https://api.imf.org/external/sdmx/2.1/data/IMF.RES,WEO/HTI.PCPIPCH+PCPIEPCH.A"
+    },
+    {
+     "ref": "HTI:poverty_rate",
+     "verdict": "confirmed",
+     "reason": "Table 3 header: 52.3 percent of population below the poverty line (2021); the line is not defined there. Predates the recent economic and security collapse, so probably understated today.",
+     "url": "https://www.imf.org/-/media/files/publications/cr/2026/english/1htiea2026001.pdf"
+    },
+    {
+     "ref": "NGA:gdp_usd_bn",
+     "verdict": "confirmed",
+     "reason": "WEO: 252.1 (2024), 290.5 (2025), 386.7 (2026). Nominal naira GDP for 2024 is 372.8 trillion, the rebased figure.",
+     "url": "https://api.imf.org/external/sdmx/2.1/data/IMF.RES,WEO/NGA.NGDPD.A"
+    },
+    {
+     "ref": "NGA:revenue_gdp",
+     "verdict": "confirmed",
+     "reason": "WEO: 11.48 (2026), 10.22 (2025), and 10.47 projected for 2027, so 2026 is a temporary high; start from about 10.5.",
+     "url": "https://api.imf.org/external/sdmx/2.1/data/IMF.RES,WEO/NGA.GGR_NGDP.A"
+    }
+   ],
+   "missing": [
+    "VAT multipliers, later vintage: Gunter et al., World Bank WPS8668 (Dec 2018) gives -1.7 (t=1.5) for the world, -3.6 for industrial Europe, -1.2 for other countries, zero below a 14% rate and -3.8 at 22%. This replaces the 2016 draft values of -2, 15% and -4.7. https://openknowledge.worldbank.org/bitstreams/29e77a4b-1bda-5b01-a369-daed0578ebbb/download",
+    "Rate rises versus base broadening: Dabla-Norris and Lima, IMF WP/18/220, 10 OECD countries. Tax RATE multiplier 1.2 after one year and 1.6 after two; tax BASE multiplier 0.3 and 0.4, not statistically significant. Pluto should have two separate levers; a single -2 overstates the cost of base broadening. https://www.imf.org/-/media/files/publications/wp/2018/wp18220.pdf.md",
+    "Laffer peak with human capital: Trabandt and Uhlig Table 8 puts the labour-tax peak near 42-43% (US, EU-14) instead of 61%, with Finland and Sweden already beyond it. https://www.federalreserve.gov/pubs/ifdp/2012/1048/ifdp1048.htm",
+    "Output cost of going to the Laffer peak: Trabandt and Uhlig Table 6 shows GDP losses of about 27% (US), 17.5% (EU-14), 22% (Germany), 14% (France) and 12% (Sweden). Headroom must never be shown as free revenue. https://www.federalreserve.gov/pubs/ifdp/2012/1048/ifdp1048.htm",
+    "Internal inconsistency: ETI central 0.25 and top revenue-maximising rate 55.6% (which needs e=0.5) cannot both be base-case values. Compute the rate from the ETI inside the model.",
+    "Transfers are not negative taxes: the Alesina et al. paper reports that cuts in entitlements and transfers bring mild, short downturns, unlike tax rises. A tax-financed UBI may therefore have a net negative output effect even when budget-neutral. No parameter for a tax-financed national transfer multiplier was supplied. https://didattica.unibocconi.it/mypage/upload/48917_20180516_102507_PP_2018_1_6P.PDF",
+    "Migration response to wealth taxes: Jakobsen et al. find about 2% fewer wealthy taxpayers per 1 pp, and aggregate falls of 0.02% in employment, 0.07% in investment and 0.10% in value added (search extract of the abstract). Far milder than the Swiss 43%. https://nber.org/papers/w32153",
+    "CBO released new budget options in December 2026 covering 2027-2036; the 2018 figure for higher US income tax rates is outdated. I could not open it (403). https://www.cbo.gov/system/files/2026-12/62259-Summary-Table.pdf",
+    "Colombia interest: CARF reports central government interest of 2.8% of GDP in 2025 and 3.2% in 2026, against 2.29 and 3.47 derived from WEO. Start the model near 3, not at the 2025 WEO dip. https://www.carf.gov.co/documents/d/guest/documento-tecnico-carf-mfmp-2026?download=true",
+    "Venezuela monetary financing: a search extract attributes to ECLAC an average above 20% of GDP for 2016-18 (seigniorage plus inflation tax), against 11.4% in Rodriguez. Definitions differ; not opened.",
+    "Venezuela revenue conflict: 16.5% of GDP (IMF WEO) against 22.4% (government plan) for 2025 on similar GDP. The gap is larger than any plausible starter UBI and should be shown as a scenario switch.",
+    "Default cost: an earlier World Bank version of Farah-Yacoub, Graf von Luckner and Reinhart gives nearly 17% after a decade instead of nearly 20%, and Kuvshinov and Zimmermann find recovery to about 1.7% by year ten. The long-run scar is therefore disputed and should be a range from about 2 to 20. https://www.nber.org/papers/w32600",
+    "Haiti taxes: the latest IMF table splits FY2026 domestic revenue of 4.3% of GDP into 2.7 domestic taxes, 1.4 customs and 0.2 other, and projects domestic revenue of only 6.0% by FY2031. https://www.imf.org/-/media/files/publications/cr/2026/english/1htiea2026001.pdf",
+    "Nigeria 2024 tax ratio from the 2026 OECD Africa edition could not be opened by me (403); the 8.2% for 2023 remains the last verified value and is on an older GDP base."
+   ]
+  }
+ },
+ {
+  "g": [
+   "transferencias",
+   "pensiones"
+  ],
+  "v": {
+   "verdicts": [
+    {
+     "ref": "us_gi_income_drop_usd_year",
+     "verdict": "confirmed",
+     "reason": "Current abstract on EconPapers: total individual income excluding transfers about 1,900/yr lower; published QJE 141(4), 2675-2734. low/high mix paper versions: 1,500 is superseded, so do not sample it as uncertainty. No CI was seen.",
+     "url": "https://econpapers.repec.org/RePEc:nbr:nberwo:32719"
+    },
+    {
+     "ref": "us_gi_participation_pp",
+     "verdict": "confirmed",
+     "reason": "Abstract: 4.2 pp decrease. Corinth-Mayhew independently tabulate -0.041 for this trial. The -2.0 'high' is a superseded version, not a bound.",
+     "url": "https://econpapers.repec.org/RePEc:nbr:nberwo:32719"
+    },
+    {
+     "ref": "us_gi_hours_week",
+     "verdict": "confirmed",
+     "reason": "Abstract: participants cut 1-2 hours/week, partners by a comparable amount. -1.5 is a midpoint, not an estimate.",
+     "url": "https://econpapers.repec.org/RePEc:nbr:nberwo:32719"
+    },
+    {
+     "ref": "us_gi_mpe_individual_derived",
+     "verdict": "confirmed",
+     "reason": "Arithmetic holds: 1,900/(12,000-600)=0.167. Gross own-income concept, temporary 3-year transfer. The -0.33 household bound is an assumption: the abstract says partner HOURS, not income, fell comparably.",
+     "url": "https://econpapers.repec.org/RePEc:nbr:nberwo:32719"
+    },
+    {
+     "ref": "mpe_us_lotteries_household",
+     "verdict": "confirmed",
+     "reason": "Comparison table, 'Our estimate': -0.523 household, -0.433 individual (2.5% discount), -0.487 individual (1.5%), -0.405 net, -0.332 pre-tax winnings. Text: about 50 cents, taxes down 10, consumption up 60.",
+     "url": "https://voices.uchicago.edu/golosov/files/2023/02/Income-effects.pdf"
+    },
+    {
+     "ref": "mpe_sweden_lotteries",
+     "verdict": "confirmed",
+     "reason": "Table 5C: -0.168/-0.144/-0.118/-0.086/-0.036 at ages 20-60, model-simulated, after-tax, 2% interest rate. Golosov et al. recompute -0.284 (individual gross, 1.5% discount), -0.267 (individual, 2.5%) and -0.333 (household, 2.5%). Central is NET: for GDP or the tax base use about -0.27 to -0.33 instead.",
+     "url": "https://eml.berkeley.edu/~saez/course/cesarinietalAER17.pdf"
+    },
+    {
+     "ref": "rich_mpe_recommended",
+     "verdict": "unverifiable",
+     "reason": "Modelling judgement, in no source. But it is described as a HOUSEHOLD gross ratio, and the household gross estimates seen are -0.333 (Sweden) and -0.523 (US). -0.25 fits individual-level values (-0.17 to -0.28). If applied to household transfers, about -0.33 is more consistent. Keep it labelled as an assumption.",
+     "url": "https://voices.uchicago.edu/golosov/files/2023/02/Income-effects.pdf"
+    },
+    {
+     "ref": "gbi_pilots_income_elasticity_large",
+     "verdict": "confirmed",
+     "reason": "Table 3, treatment group >=500: mean -0.18, median -0.16, min -0.41, max 0.02, N=4; mean employment effect -3.2 pp. All pilots: mean 0.04, N=27. The document labels itself an AEI working paper.",
+     "url": "https://cosm.aei.org/wp-content/uploads/2026/02/Corinth-and-Mayhew-Guaranteed-Basic-Income-Pilots-1.pdf"
+    },
+    {
+     "ref": "income_elasticity_literature_us",
+     "verdict": "confirmed",
+     "reason": "Table 3 shows CBO -0.1 to 0 and National Academies 0/-0.085/-0.12. The same paper cites other work as negative as -0.15 (men), -0.14 (single women) and -0.18 (married women), so the low bound of -0.12 is somewhat tight.",
+     "url": "https://cosm.aei.org/wp-content/uploads/2026/02/Corinth-and-Mayhew-Guaranteed-Basic-Income-Pilots-1.pdf"
+    },
+    {
+     "ref": "alaska_employment_pp",
+     "verdict": "confirmed",
+     "reason": "+0.001, 95% CI [-0.030, 0.033], p=0.942. The authors say the income effect alone implies about -1.7 pp.",
+     "url": "https://home.uchicago.edu/j1s/Jones_Alaska_2022.pdf"
+    },
+    {
+     "ref": "alaska_parttime_pp",
+     "verdict": "confirmed",
+     "reason": "+0.018 [0.004, 0.032], p=0.020. Hours -0.796 [-1.751, 0.191], p=0.084.",
+     "url": "https://home.uchicago.edu/j1s/Jones_Alaska_2022.pdf"
+    },
+    {
+     "ref": "finland_days_year1",
+     "verdict": "confirmed",
+     "reason": "A search extract of the authors' institute press release gives 1.5 days, 95% CI -2.3 to 5.4, control mean 49. The working paper PDF returned 403 to me, so this is confirmed from an extract only.",
+     "url": "https://www.eurekalert.org/pub_releases/2021-06/vife-tfb060721.php"
+    },
+    {
+     "ref": "finland_days_year2",
+     "verdict": "corrected",
+     "corrected_central": 6.6,
+     "corrected_low": 0,
+     "corrected_high": 6.6,
+     "reason": "The University of Helsinki page says six days, not attributable to basic income alone. A search extract of VATT WP 142 gives 6.6 days for year 2; its CI was cut off and the PDF was blocked. Small change. High equal to the point estimate is not an upper confidence bound. Still confounded by the activation reform.",
+     "url": "https://econpapers.repec.org/RePEc:fer:wpaper:142"
+    },
+    {
+     "ref": "lmic_lfp_effect_pp",
+     "verdict": "confirmed",
+     "reason": "2024 IPR version text: +4.4 pp (2.2, 6.6) at median total transfer, +5.6 (2.1, 9.2) at median monthly tranche. A February 2026 CEPR version (DP 21175, 115 studies of 72 programmes) exists; its abstract keeps labour supply positive, but I could not read its magnitudes.",
+     "url": "https://www.ipr.northwestern.edu/documents/working-papers/2024/wp-24-21.pdf"
+    },
+    {
+     "ref": "lmic_hours_effect_week",
+     "verdict": "confirmed",
+     "reason": "Text: +0.4 h (-0.4, 1.2) total transfer; +0.2 h (0.012, 0.447) monthly tranche.",
+     "url": "https://www.ipr.northwestern.edu/documents/working-papers/2024/wp-24-21.pdf"
+    },
+    {
+     "ref": "lmic_income_gain_per_100usd",
+     "verdict": "confirmed",
+     "reason": "Text: $1.4/month per $100 of TOTAL transfer (1.0, 1.9); $22.6 per $100 MONTHLY tranche (15.4, 30.6). Unit trap: a UBI is a monthly stream, so the stock-based 1.4 must not be applied to each monthly payment.",
+     "url": "https://www.ipr.northwestern.edu/documents/working-papers/2024/wp-24-21.pdf"
+    },
+    {
+     "ref": "lmic_mpe_recommended",
+     "verdict": "unverifiable",
+     "reason": "Modelling judgement, in no source. Zero is conservative against the positive trial results, but those trials are donor-funded and have no tax side.",
+     "url": "https://www.ipr.northwestern.edu/documents/working-papers/2024/wp-24-21.pdf"
+    },
+    {
+     "ref": "kenya_transfer_multiplier",
+     "verdict": "confirmed",
+     "reason": "Table V: average 2.52 (SE 1.39), M<1 p=0.14; expenditure 2.58 (1.44); income 2.47 (1.71). Omitted nuance: the JOINT test that both multipliers are below 1 gives p=0.07, which the authors call marginally significant.",
+     "url": "https://par.nsf.gov/servlets/purl/10445626"
+    },
+    {
+     "ref": "kenya_price_effect_pct",
+     "verdict": "confirmed",
+     "reason": "Average 0.1%, below 1.2% for every product, 0.2-0.3% for less tradable goods in isolated markets; 5-7% for protein-rich foods in the Philippines, as cited.",
+     "url": "https://par.nsf.gov/servlets/purl/10445626"
+    },
+    {
+     "ref": "brazil_bolsa_relative_multiplier",
+     "verdict": "confirmed",
+     "reason": "Table 1 2SLS: 2.00 parsimonious, 3.22 benchmark. 2.5 also equals the calibrated model's impact value. 2-3.2 is the specification range only: the state-clustered wild-bootstrap 90% CI is 0.20-3.6 and 0.84-5.5. Informal +4.2%. Formal -1 to -3%, not robust across specifications.",
+     "url": "https://frbsf.org/wp-content/uploads/wp2024-02.pdf"
+    },
+    {
+     "ref": "social_transfer_multiplier_latam",
+     "verdict": "confirmed",
+     "reason": "Abstract: 0.9 in Latin America against 0.3 in developed countries; hand-to-mouth share 60% against 23%. High equal to central is not a real upper bound.",
+     "url": "https://openknowledge.worldbank.org/bitstreams/2edccfe3-b801-56ec-8c31-1ade09274f7c/download"
+    },
+    {
+     "ref": "social_transfer_multiplier_developed",
+     "verdict": "confirmed",
+     "reason": "Abstract: 0.3 in developed countries. Bounds are the researcher's own.",
+     "url": "https://openknowledge.worldbank.org/bitstreams/2edccfe3-b801-56ec-8c31-1ade09274f7c/download"
+    },
+    {
+     "ref": "ubi_ge_longrun_gdp_us",
+     "verdict": "confirmed",
+     "reason": "2020 version: GDP -12.9%, capital -20.2%, efficiency labour -9.2%, college share -12.4%; tax +4 then +5.8 pp; $11,000 per household in year-2000 dollars (2-adult poverty line). The AER 2024 abstract has no GDP figure, so the published magnitude stays unchecked. Central equal to low is a single model run: present it as a stress case, not a central expectation.",
+     "url": "https://repec.cepr.org/repec/cpr/ceprdp/DP14869.pdf"
+    },
+    {
+     "ref": "targeting_admin_cost_pct",
+     "verdict": "confirmed",
+     "reason": "Text: an additional 0.8% (Indonesia) and 1.7% (Peru) of the overall transfer budget per year.",
+     "url": "https://economics.mit.edu/sites/default/files/publications/JEP%20UBI%20vs%20Targeted%20Final.pdf"
+    },
+    {
+     "ref": "universal_pension_admin_cost_pct",
+     "verdict": "confirmed",
+     "reason": "A search extract of the 2026 Trustees Report gives 0.4% of total cost in 2025 (benefits 99.2%); OASI alone $4.3bn of $1,448.8bn, about 0.3%. The page itself returned 403. The 0.8% high was not checked.",
+     "url": "https://www.ssa.gov/oact/TR/2026/III_A_cyoper.html"
+    },
+    {
+     "ref": "mature_cct_admin_cost_pct",
+     "verdict": "confirmed",
+     "reason": "Opened the slides: 'Around 10-12% for most mature, large CCT'. An old slide deck, not a dataset: low confidence.",
+     "url": "https://www.worldbank.org/content/dam/Worldbank/Event/safetynets/1.%20Lindert_UCTs%20and%20CCTs%20for%20SSNCC.pdf"
+    },
+    {
+     "ref": "proxy_means_exclusion_error_pct",
+     "verdict": "confirmed",
+     "reason": "Text: 22-31% inclusion error at 20% exclusion error. The parameter id says 'exclusion_error' but the value is INCLUSION error: rename it to avoid misuse in code.",
+     "url": "https://economics.mit.edu/sites/default/files/publications/JEP%20UBI%20vs%20Targeted%20Final.pdf"
+    },
+    {
+     "ref": "exclusion_error_targeted_real_pct",
+     "verdict": "confirmed",
+     "reason": "The page gives 44-97% across 38 programmes. The 70 central is an invented midpoint with no published basis, from an advocacy organisation. Use the range, not 70 as an estimate.",
+     "url": "https://www.developmentpathways.co.uk/?p=5656"
+    },
+    {
+     "ref": "exclusion_error_universal_pct",
+     "verdict": "confirmed",
+     "reason": "Page: 8% for Renta Dignidad, 2% for the Mongolian child programme. Only two cases, so weak for low-capacity states.",
+     "url": "https://www.developmentpathways.co.uk/?p=5656"
+    },
+    {
+     "ref": "leakage_public_works_india_pct_cut",
+     "verdict": "confirmed",
+     "reason": "NREGS -12.7 pp (41%), SSP -2.8 pp (47%). Implied baselines of 31% and 6% are correct divisions.",
+     "url": "https://www.povertyactionlab.org/sites/default/files/publications/Building-State-Capacity_Feb2016.pdf"
+    },
+    {
+     "ref": "overpayment_means_tested_uk_pct",
+     "verdict": "confirmed",
+     "reason": "FYE 2026: UC 8.5% (GBP 6,720m), Pension Credit 10.0%, Housing Benefit 6.2%, all benefits 3.2%.",
+     "url": "https://www.gov.uk/government/statistics/fraud-and-error-in-the-benefit-system-financial-year-ending-fye-2026-estimates/fraud-and-error-in-the-benefit-system-financial-year-ending-fye-2026-estimates"
+    },
+    {
+     "ref": "overpayment_universal_uk_pct",
+     "verdict": "confirmed",
+     "reason": "State Pension overpayment 0.2% (GBP 230m) in FYE 2026, 0.1% in FYE 2025. The State Pension is contributory, not universal, so it is only a proxy. The 0.3% underpayment was not checked.",
+     "url": "https://www.gov.uk/government/statistics/fraud-and-error-in-the-benefit-system-financial-year-ending-fye-2026-estimates/fraud-and-error-in-the-benefit-system-financial-year-ending-fye-2026-estimates"
+    },
+    {
+     "ref": "takeup_means_tested_min_income_pct",
+     "verdict": "confirmed",
+     "reason": "Opened the DREES PDF: RSA non-take-up 34% per quarter and 20% long-term (2018); Germany about 35%; Finland 29% (2017); Belgium 62% (2005, about 100 cases).",
+     "url": "https://drees.solidarites-sante.gouv.fr/sites/default/files/2022-07/Non-take-up of minimum social benefits quantification in Europe. A salient phenomenon still not making public policy headlines_0.pdf"
+    },
+    {
+     "ref": "pension_net_elasticity_oadr",
+     "verdict": "confirmed",
+     "reason": "Recomputed from the API: 40 areas, median 0.30; quartiles -0.05 and 0.52 (low 0.0 is slightly high); Denmark -0.70, Korea 1.34. The sample has only OECD, EU countries and Brazil, with EU27 and OECD aggregates counted as countries. It is out of sample for IND, IDN, NGA, BGD, HTI and COL, where coverage is growing.",
+     "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_PAG@DF_PAG,/all?startPeriod=2017&dimensionAtObservation=AllDimensions"
+    },
+    {
+     "ref": "pension_gross_elasticity_oadr",
+     "verdict": "confirmed",
+     "reason": "Recomputed: ln(17.5/11.4)/ln(59.1/36.1)=0.87 with inputs read in the report.",
+     "url": "https://economy-finance.ec.europa.eu/document/download/971dd209-41c2-425d-94f8-e3c3c3459af9_en?filename=ip279_en.pdf"
+    },
+    {
+     "ref": "pension_offset_share",
+     "verdict": "corrected",
+     "corrected_central": 0.76,
+     "corrected_low": 0.25,
+     "corrected_high": 1.2,
+     "reason": "5.7/6.1=0.93 is right only for the EU aggregate. Applying the same formula to the 28 country rows of Table I.1.10 gives a median of 0.76, from 0.00 (Hungary) to 1.47 (Latvia): Spain 0.66, Germany 0.72, Finland 0.76, Norway 0.75, France 1.13, Sweden 1.08. For a country simulator use the country value, or 0.76. Low/high are my judgement from that spread.",
+     "url": "https://economy-finance.ec.europa.eu/document/download/971dd209-41c2-425d-94f8-e3c3c3459af9_en?filename=ip279_en.pdf"
+    },
+    {
+     "ref": "benefit_ratio_change_eu",
+     "verdict": "confirmed",
+     "reason": "Table I.1.16: EU 43.2, 39.3, 35.8 (-7.3). Spain, France, Germany, Finland, Sweden and Norway levels all match. The stated low is Norway's -20.5; Greece (-23.4) is lower.",
+     "url": "https://economy-finance.ec.europa.eu/document/download/971dd209-41c2-425d-94f8-e3c3c3459af9_en?filename=ip279_en.pdf"
+    },
+    {
+     "ref": "coverage_ratio_effect_eu",
+     "verdict": "confirmed",
+     "reason": "Table I.1.10: EU -1.5, Austria -4.0, Luxembourg +1.8 (the report says Luxembourg's breakdown is not meaningful). Norway is +1.1. Coverage 123.4 to 108.8.",
+     "url": "https://economy-finance.ec.europa.eu/document/download/971dd209-41c2-425d-94f8-e3c3c3459af9_en?filename=ip279_en.pdf"
+    },
+    {
+     "ref": "health_elasticity_oadr",
+     "verdict": "confirmed",
+     "reason": "Inputs 6.9 to 7.1/7.3/8.1 verified. Recomputed 0.06, 0.11 and 0.33. The 2022 base still carries pandemic-era spending (6.9, then 6.6 in 2024): from 2024, the rise to 7.3 is larger.",
+     "url": "https://economy-finance.ec.europa.eu/document/download/971dd209-41c2-425d-94f8-e3c3c3459af9_en?filename=ip279_en.pdf"
+    },
+    {
+     "ref": "ltc_elasticity_oadr",
+     "verdict": "confirmed",
+     "reason": "1.7 to 2.6 baseline gives 0.86; 4.5 in the risk scenario (Table I.3.9) gives 1.97. Norway 4.0-7.5, Finland 2.1-3.9, Germany 1.9-2.3 and Spain 0.8-1.7 match.",
+     "url": "https://economy-finance.ec.europa.eu/document/download/971dd209-41c2-425d-94f8-e3c3c3459af9_en?filename=ip279_en.pdf"
+    },
+    {
+     "ref": "health_excess_cost_growth",
+     "verdict": "confirmed",
+     "reason": "Box I.2.2: 1-2% faster than GDP per capita; IMF (2010) 1.2% for 27 advanced economies 1980-2008; other work about 1.5%; countries -0.9% to 2.4%. This is historical: the report's own baseline adds far less.",
+     "url": "https://economy-finance.ec.europa.eu/document/download/971dd209-41c2-425d-94f8-e3c3c3459af9_en?filename=ip279_en.pdf"
+    },
+    {
+     "ref": "health_income_elasticity",
+     "verdict": "confirmed",
+     "reason": "Box I.2.1: 0.72 with an upper value of 1.13. The same box says cross-sectional individual studies find small or negative elasticities, so low=central understates downside uncertainty.",
+     "url": "https://economy-finance.ec.europa.eu/document/download/971dd209-41c2-425d-94f8-e3c3c3459af9_en?filename=ip279_en.pdf"
+    },
+    {
+     "ref": "longevity_shock_pension",
+     "verdict": "confirmed",
+     "reason": "Text: about two more years of life expectancy adds 0.4 pp of GDP in 2070; Sweden, Italy and Greece show reductions. The range is a graph reading only.",
+     "url": "https://economy-finance.ec.europa.eu/document/download/971dd209-41c2-425d-94f8-e3c3c3459af9_en?filename=ip279_en.pdf"
+    },
+    {
+     "ref": "longevity_trend_eu",
+     "verdict": "confirmed",
+     "reason": "78.4 to 86.1 (men) and 84.0 to 90.4 (women) over 48 years gives 0.160 and 0.133, mean 0.147.",
+     "url": "https://economy-finance.ec.europa.eu/document/download/971dd209-41c2-425d-94f8-e3c3c3459af9_en?filename=ip279_en.pdf"
+    },
+    {
+     "ref": "retirement_age_saving",
+     "verdict": "confirmed",
+     "reason": "A search extract of the authors' IMF F&D article (2016) gives roughly 2 pp of GDP from a five-year rise reached by 2100, in more and less developed economies alike. IMF pages blocked direct reading. It is a 2100 saving: do not book it by 2050.",
+     "url": "https://www.imf.org/external/pubs/ft/fandd/2016/03/clements.htm"
+    },
+    {
+     "ref": "imf_pension_pressure_2050_europe",
+     "verdict": "confirmed",
+     "reason": "Opened the PDF: 0.75 pp over the next 10 years in Advanced Europe; by 2050, 3 pp (CESEE) and 1.75 pp (Advanced Europe).",
+     "url": "https://www.imf.org/-/media/files/publications/dp/2025/english/ltspieea.pdf"
+    },
+    {
+     "ref": "col_reform_semicontributory_cost",
+     "verdict": "confirmed",
+     "reason": "MFMP 2026: additional obligations near 0.4% of GDP, mainly the semi-contributory pillar, fully co-financed by the FAPC. It assumes a full year 2027 start; entry into force on 1 April 2027 would make the first-year figure smaller. The 0.2 low was not checked.",
+     "url": "https://img.lalr.co/cms/2026/06/13100316/MFMP-2026-1.pdf"
+    },
+    {
+     "ref": "col_colpensiones_spending_path",
+     "verdict": "confirmed",
+     "reason": "MFMP: RPM spending rises 0.7 pp to 4.9% of GDP, average 4.6%; FOMAG 0.9, military/police 0.8, FOPEP 0.7; Nation transfers 2.5% in 2037; +0.79 pp in 2037 if all pensions follow the minimum wage. Low 4.6 is the period average, not a 2037 lower bound.",
+     "url": "https://img.lalr.co/cms/2026/06/13100316/MFMP-2026-1.pdf"
+    },
+    {
+     "ref": "COL:social_assistance_gdp",
+     "verdict": "confirmed",
+     "reason": "ASPIRE file: 1.254 excluding health, 2.657 including it; UCT 0.721, CCT 0.052, social pensions 0.137.",
+     "url": "https://thedocs.worldbank.org/en/doc/b48fbbe1d8f0f2b91775cbe0abbd99c8-0380082021/original/EXP-SA-expenditure-GDP.xlsx"
+    },
+    {
+     "ref": "BRA:social_assistance_gdp",
+     "verdict": "confirmed",
+     "reason": "ASPIRE 1.963 (2020-2022). Outdated for 2026, as the note says.",
+     "url": "https://thedocs.worldbank.org/en/doc/b48fbbe1d8f0f2b91775cbe0abbd99c8-0380082021/original/EXP-SA-expenditure-GDP.xlsx"
+    },
+    {
+     "ref": "CHN:social_assistance_gdp",
+     "verdict": "confirmed",
+     "reason": "ASPIRE 1.079. It includes social pensions 0.508, which are also inside China's pension spending of 5.3-5.5: double-count risk.",
+     "url": "https://thedocs.worldbank.org/en/doc/b48fbbe1d8f0f2b91775cbe0abbd99c8-0380082021/original/EXP-SA-expenditure-GDP.xlsx"
+    },
+    {
+     "ref": "IDN:social_assistance_gdp",
+     "verdict": "confirmed",
+     "reason": "ASPIRE 0.421, 0.691 including health.",
+     "url": "https://thedocs.worldbank.org/en/doc/b48fbbe1d8f0f2b91775cbe0abbd99c8-0380082021/original/EXP-SA-expenditure-GDP.xlsx"
+    },
+    {
+     "ref": "BGD:social_assistance_gdp",
+     "verdict": "confirmed",
+     "reason": "ASPIRE 0.642; social pensions 0.260.",
+     "url": "https://thedocs.worldbank.org/en/doc/b48fbbe1d8f0f2b91775cbe0abbd99c8-0380082021/original/EXP-SA-expenditure-GDP.xlsx"
+    },
+    {
+     "ref": "NGA:social_assistance_gdp",
+     "verdict": "confirmed",
+     "reason": "ASPIRE 0.123, 0.129 with health.",
+     "url": "https://thedocs.worldbank.org/en/doc/b48fbbe1d8f0f2b91775cbe0abbd99c8-0380082021/original/EXP-SA-expenditure-GDP.xlsx"
+    },
+    {
+     "ref": "IND:social_assistance_gdp",
+     "verdict": "confirmed",
+     "reason": "One Pager text: central government spent 1.5% of GDP on social assistance in 2016. Central only and ten years old: low confidence.",
+     "url": "https://repositorio.ipea.gov.br/bitstream/11058/15701/1/en_OP490_Social_protection_profile_India.pdf"
+    },
+    {
+     "ref": "HTI:social_assistance_gdp",
+     "verdict": "confirmed",
+     "reason": "A second search extract of the World Bank HCI brief gives 0.2% of GDP in 2019 (regional average 1.4%); the file is blocked. A search extract of IMF 2024 gives broader 'social spending' of 1.3% of GDP in FY2023, a different concept.",
+     "url": "https://databankfiles.worldbank.org/public/ddpext_download/hci/HCI_2pager_HTI.pdf"
+    },
+    {
+     "ref": "USA:social_assistance_gdp",
+     "verdict": "confirmed",
+     "reason": "Sum reproduced: 0.775+0.061+0.230=1.07. The field name misleads: it is a SOCX residual that omits refundable tax credits and SSI-type benefits, so it must not be ranked against ASPIRE values.",
+     "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,1.0/all?startPeriod=2019"
+    },
+    {
+     "ref": "AUS:social_assistance_gdp",
+     "verdict": "confirmed",
+     "reason": "Sum reproduced (1.29). As noted it omits the means-tested Age Pension; cash old-age and survivors spending is 3.4% of GDP, so replaceable non-contributory spending is badly understated.",
+     "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,1.0/all?startPeriod=2019"
+    },
+    {
+     "ref": "DEU:social_assistance_gdp",
+     "verdict": "confirmed",
+     "reason": "Sum reproduced: 0.156+0.831+0.528=1.52 (2021).",
+     "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,1.0/all?startPeriod=2019"
+    },
+    {
+     "ref": "GBR:social_assistance_gdp",
+     "verdict": "confirmed",
+     "reason": "Sum reproduced: 3.57 (2022).",
+     "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,1.0/all?startPeriod=2019"
+    },
+    {
+     "ref": "CAN:social_assistance_gdp",
+     "verdict": "confirmed",
+     "reason": "Sum reproduced: 3.61 (2022).",
+     "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,1.0/all?startPeriod=2019"
+    },
+    {
+     "ref": "NZL:social_assistance_gdp",
+     "verdict": "confirmed",
+     "reason": "Sum reproduced: 4.56 (2022). High because general assistance sits in 'other', not because it is comparable with ASPIRE.",
+     "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,1.0/all?startPeriod=2019"
+    },
+    {
+     "ref": "KOR:social_assistance_gdp",
+     "verdict": "confirmed",
+     "reason": "Sum reproduced: 1.58 (2022). 2021 was 2.07, so 2022 may still hold temporary COVID transfers.",
+     "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,1.0/all?startPeriod=2019"
+    },
+    {
+     "ref": "COL:public_social_spending_total_gdp",
+     "verdict": "confirmed",
+     "reason": "API: 14.063 (2023).",
+     "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,1.0/all?startPeriod=2019"
+    },
+    {
+     "ref": "USA:public_social_spending_total_gdp",
+     "verdict": "confirmed",
+     "reason": "API: 19.814 (2024).",
+     "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,1.0/all?startPeriod=2019"
+    },
+    {
+     "ref": "DEU:public_social_spending_total_gdp",
+     "verdict": "confirmed",
+     "reason": "API: 27.854 (2024).",
+     "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,1.0/all?startPeriod=2019"
+    },
+    {
+     "ref": "FRA:public_social_spending_total_gdp",
+     "verdict": "confirmed",
+     "reason": "API: 30.649 (2024).",
+     "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,1.0/all?startPeriod=2019"
+    },
+    {
+     "ref": "JPN:public_social_spending_total_gdp",
+     "verdict": "confirmed",
+     "reason": "API: 24.736 (2022).",
+     "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,1.0/all?startPeriod=2019"
+    },
+    {
+     "ref": "NOR:public_social_spending_total_gdp",
+     "verdict": "confirmed",
+     "reason": "API: 24.055 (2024), but 18.5 in 2022: the ratio swings with oil and gas GDP. Use a multi-year average.",
+     "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,1.0/all?startPeriod=2019"
+    },
+    {
+     "ref": "COL:poverty_line_national_lcu_month",
+     "verdict": "confirmed",
+     "reason": "DANE: COP 482,041 in 2025, 460,198 in 2024, +4.7%.",
+     "url": "https://www.dane.gov.co/files/operaciones/PM/bol-PM-2025.pdf"
+    },
+    {
+     "ref": "COL:extreme_poverty_line_national_lcu_month",
+     "verdict": "confirmed",
+     "reason": "DANE: COP 236,580 in 2025 (227,220 in 2024).",
+     "url": "https://www.dane.gov.co/files/operaciones/PM/bol-PM-2025.pdf"
+    },
+    {
+     "ref": "IDN:poverty_line_national_lcu_month",
+     "verdict": "confirmed",
+     "reason": "Article text: Rp669,235 per capita per month in March 2026.",
+     "url": "https://www.cnbcindonesia.com/news/20260805123045-4-756741/bps-garis-kemiskinan-ri-naik-jadi-rp-669235-kapita-per-bulan"
+    },
+    {
+     "ref": "BRA:poverty_line_national_lcu_month",
+     "verdict": "confirmed",
+     "reason": "Search extracts of press coverage of the IBGE release of 4 December 2026 give BRL 773 (poverty) and BRL 279 (extreme) per person per month for 2025. The IBGE page itself returned 403.",
+     "url": "https://www.infomoney.com.br/economia/ibge-em-um-ano-86-mi-de-brasileiros-deixaram-a-pobreza-e-19-mi-sairam-da-miseria/"
+    },
+    {
+     "ref": "BGD:poverty_line_national_lcu_month",
+     "verdict": "confirmed",
+     "reason": "Prothom Alo text: Tk 3,822 per month, BBS upper poverty line.",
+     "url": "https://en.prothomalo.com/amp/story/bangladesh/1x69rnqvx1"
+    },
+    {
+     "ref": "NGA:poverty_line_national_lcu_month",
+     "verdict": "unverifiable",
+     "reason": "The UNCTAD file returned 403 and I found no other source. A 2018/19 naira line is unusable without CPI uprating; a PPP line is safer.",
+     "url": "https://unctad.org/system/files/official-document/aldc2026d2_en.pdf"
+    },
+    {
+     "ref": "HTI:poverty_line_national_lcu_month",
+     "verdict": "confirmed",
+     "reason": "World Bank text: 82.2 HTG per day (moderate) and 41.7 HTG (extreme), 2012. 82.2 x 30.42 = 2,500.",
+     "url": "https://worldbank.org/content/dam/Worldbank/Highlights%20%26%20Features/lac/LC3/english%20pauvrete%20et%20inclusion%20sociale%20en%20haiti.pdf"
+    },
+    {
+     "ref": "IND:poverty_line_rural_lcu_month",
+     "verdict": "confirmed",
+     "reason": "Article: SBI Research 1,632 rural and 1,944 urban for 2023-24. Unofficial.",
+     "url": "https://www.downtoearth.org.in/governance/poverty-lines-drawn-conveniently-why-indias-latest-poverty-claim-is-drawing-familiar-criticism"
+    },
+    {
+     "ref": "IND:poverty_line_national_lcu_month",
+     "verdict": "confirmed",
+     "reason": "Inputs 2,515 rural and 3,639 urban seen in the article. The 64/36 blend gives 2,920; the population split was not checked. Unofficial.",
+     "url": "https://www.downtoearth.org.in/governance/poverty-lines-drawn-conveniently-why-indias-latest-poverty-claim-is-drawing-familiar-criticism"
+    },
+    {
+     "ref": "CHN:minimum_income_urban_lcu_month",
+     "verdict": "confirmed",
+     "reason": "Search results report the Ministry of Civil Affairs conference of 30 July 2026, carried by several outlets: 840.8 urban and 629.1 rural per person per month at end-June 2026. These are per-person top-up standards, not poverty lines.",
+     "url": "https://m.gmw.cn/2026-07/31/content_1304540809.htm"
+    },
+    {
+     "ref": "CHN:minimum_income_rural_lcu_month",
+     "verdict": "confirmed",
+     "reason": "629.1 per person per month, same conference, from search results.",
+     "url": "https://m.gmw.cn/2026-07/31/content_1304540809.htm"
+    },
+    {
+     "ref": "VEN:food_basket_per_person_lcu_month",
+     "verdict": "confirmed",
+     "reason": "655,201.72 VES for a five-person family confirmed in a search extract of a second outlet; /5 = 131,040. Implied rate 880 VES/USD; El Diario's own page cites 918.76, so the bolivar value ages within weeks.",
+     "url": "https://www.aporrea.org/economia/n426414.html"
+    },
+    {
+     "ref": "VEN:food_basket_per_person_usd_month",
+     "verdict": "confirmed",
+     "reason": "USD 744.55 for five people = 148.9. El Diario says the total includes USD 12.73 of bottled water.",
+     "url": "https://eldiario.com/2026/11/20/canasta-alimentaria-octubre-2026/"
+    },
+    {
+     "ref": "USA:poverty_line_national_lcu_month",
+     "verdict": "confirmed",
+     "reason": "Federal Register: 15,960 for one person, +5,680 per additional person. A per-capita line for a 4-person household is therefore about 8,250 per year (688/month), roughly half of 1,330.",
+     "url": "https://www.govinfo.gov/content/pkg/FR-2026-01-15/html/2026-00755.htm"
+    },
+    {
+     "ref": "USA:min_income_single_lcu_month",
+     "verdict": "confirmed",
+     "reason": "API: 3,504 per year, 7% of median (2025).",
+     "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.JAI,DSD_TAXBEN_IA@DF_IA,1.0/all?startPeriod=2021"
+    },
+    {
+     "ref": "GBR:poverty_line_national_lcu_month",
+     "verdict": "confirmed",
+     "reason": "API: 15,678/12 = 1,306.5; 63% of median; 400 without housing. Number right, label wrong: it is a benefit level, not a poverty line. Rename this field for all OECD rows.",
+     "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.JAI,DSD_TAXBEN_IA@DF_IA,1.0/all?startPeriod=2021"
+    },
+    {
+     "ref": "DEU:poverty_line_national_lcu_month",
+     "verdict": "confirmed",
+     "reason": "API: 12,702/12 = 1,058.5; 37% of median. Benefit level, below a usual 50-60% relative line.",
+     "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.JAI,DSD_TAXBEN_IA@DF_IA,1.0/all?startPeriod=2021"
+    },
+    {
+     "ref": "JPN:poverty_line_national_lcu_month",
+     "verdict": "confirmed",
+     "reason": "API: 1,588,750/12 = 132,396 (2024); no 2025 value.",
+     "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.JAI,DSD_TAXBEN_IA@DF_IA,1.0/all?startPeriod=2021"
+    },
+    {
+     "ref": "CAN:poverty_line_national_lcu_month",
+     "verdict": "confirmed",
+     "reason": "API: 10,216/12 = 851.3; 17% of median. Do not use as a floor: replace with the official Market Basket Measure or a share of median income.",
+     "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.JAI,DSD_TAXBEN_IA@DF_IA,1.0/all?startPeriod=2021"
+    },
+    {
+     "ref": "KOR:poverty_line_national_lcu_month",
+     "verdict": "confirmed",
+     "reason": "API: 13,404,000/12 = 1,117,000 (2025).",
+     "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.JAI,DSD_TAXBEN_IA@DF_IA,1.0/all?startPeriod=2021"
+    },
+    {
+     "ref": "SGP:poverty_line_national_lcu_month",
+     "verdict": "unverifiable",
+     "reason": "The source document was blocked for the researcher and I did not find a replacement. It is a benefit for people unable to work, not a poverty line.",
+     "url": "https://www.mof.gov.sg/docs/librariesprovider3/budget2025/download/pdf/annexb1.pdf"
+    },
+    {
+     "ref": "COL:pension_spending_gdp",
+     "verdict": "confirmed",
+     "reason": "API: 5.702 (2023), 5.079 (2022). The ministry's 2037 components (4.9+0.9+0.8+0.7, about 7.3) are a different perimeter.",
+     "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_PUB_OLD,/all?startPeriod=2017&dimensionAtObservation=AllDimensions"
+    },
+    {
+     "ref": "USA:pension_spending_gdp",
+     "verdict": "confirmed",
+     "reason": "API: 7.314 (2023).",
+     "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_PUB_OLD,/all?startPeriod=2017&dimensionAtObservation=AllDimensions"
+    },
+    {
+     "ref": "DEU:pension_spending_gdp",
+     "verdict": "confirmed",
+     "reason": "API: 10.791 (2021).",
+     "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_PUB_OLD,/all?startPeriod=2017&dimensionAtObservation=AllDimensions"
+    },
+    {
+     "ref": "FRA:pension_spending_gdp",
+     "verdict": "confirmed",
+     "reason": "API: 13.396 (2022).",
+     "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_PUB_OLD,/all?startPeriod=2017&dimensionAtObservation=AllDimensions"
+    },
+    {
+     "ref": "ESP:pension_spending_gdp",
+     "verdict": "confirmed",
+     "reason": "API: 12.282 (2021); 12.8 in 2020. The OECD path base of 13.7 for 2025 is a better current level.",
+     "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_PUB_OLD,/all?startPeriod=2017&dimensionAtObservation=AllDimensions"
+    },
+    {
+     "ref": "NOR:pension_spending_gdp",
+     "verdict": "confirmed",
+     "reason": "API: 6.463 (2021), 7.581 (2020). The 2024 Ageing Report puts Norway at 10.8 in 2022, in line with the OECD path (11.1 in 2023). A mainland-GDP denominator is a plausible cause but I did not verify it. Do not combine 6.5 with the 12.0 for 2050.",
+     "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_PUB_OLD,/all?startPeriod=2017&dimensionAtObservation=AllDimensions"
+    },
+    {
+     "ref": "JPN:pension_spending_gdp",
+     "verdict": "confirmed",
+     "reason": "API: 9.154 (2022).",
+     "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_PUB_OLD,/all?startPeriod=2017&dimensionAtObservation=AllDimensions"
+    },
+    {
+     "ref": "BRA:pension_spending_gdp",
+     "verdict": "confirmed",
+     "reason": "ILO annex: 11.9 old-age (2022, national source), inside 21.5 total and 17.0 excluding health.",
+     "url": "https://www.fnv.nl/getmedia/9882c77f-b381-41a1-a643-1d3fa6fbec18/WSPR-2024-EN-WEB-0-1.pdf"
+    },
+    {
+     "ref": "CHN:pension_spending_gdp",
+     "verdict": "unverifiable",
+     "reason": "The ministry PDF did not load for me. Resident-scheme outlays of 622.3 bn appear in one secondary article; urban-employee outlays of 7,120.3 bn could not be checked. The arithmetic (5.5%) is right and close to ILO's 5.3 for 2021, which I did see.",
+     "url": "https://www.mohrss.gov.cn/SYrlzyhshbzb/zwgk/szrs/tjgb/202607/W020260716567491153024.pdf"
+    },
+    {
+     "ref": "IND:pension_spending_gdp",
+     "verdict": "confirmed",
+     "reason": "ILO annex: 2.8 old-age (2021), 4.0 total excluding health.",
+     "url": "https://www.fnv.nl/getmedia/9882c77f-b381-41a1-a643-1d3fa6fbec18/WSPR-2024-EN-WEB-0-1.pdf"
+    },
+    {
+     "ref": "BGD:pension_spending_gdp",
+     "verdict": "confirmed",
+     "reason": "ILO annex: 0.7 (2022).",
+     "url": "https://www.fnv.nl/getmedia/9882c77f-b381-41a1-a643-1d3fa6fbec18/WSPR-2024-EN-WEB-0-1.pdf"
+    },
+    {
+     "ref": "NGA:pension_spending_gdp",
+     "verdict": "confirmed",
+     "reason": "ILO annex does show 0.0 (2019), but the same source reports 19.6% old-age coverage in 2022, so zero is a rounding or reporting artefact. Treat as missing or low, not as zero.",
+     "url": "https://www.fnv.nl/getmedia/9882c77f-b381-41a1-a643-1d3fa6fbec18/WSPR-2024-EN-WEB-0-1.pdf"
+    },
+    {
+     "ref": "VEN:pension_spending_gdp",
+     "verdict": "confirmed",
+     "reason": "Plan Venezuela Renace: 1.5, 2.1 and 2.4% of GDP in 2023, 2024 and 2025. The same plan projects 3.5% for 2026 and a peak of 4.4% in 2031, so 2.4 is already low for a 2026 base year. Government figures.",
+     "url": "https://www.mppef.gob.ve/wp-content/uploads/2026/11/Plan-Venezuela-Renace-ESP-ENG.pdf"
+    },
+    {
+     "ref": "COL:pension_coverage",
+     "verdict": "confirmed",
+     "reason": "UN SDG: 59.61 (2025), 51.4 (2022). In 2022 ILO splits it into 22.2 contributory and 29.2 non-contributory, so more than half of coverage is the small transfer.",
+     "url": "https://unstats.un.org/sdgapi/v1/sdg/Series/Data?seriesCode=SI_COV_PENSN&areaCode=170"
+    },
+    {
+     "ref": "VEN:pension_coverage",
+     "verdict": "corrected",
+     "corrected_central": 100,
+     "reason": "The value (100, 2019) is right, though it jumps from 59.4 in 2012 and is doubtful. The note and the related finding are misleading: VES 130 (under USD 1) is only the base pension. The government plan states pensions rose from USD 50 to USD 70 a month in May 2026, and press search extracts report the war bonus for pensioners at about USD 70. Net off about USD 70, not USD 1.",
+     "url": "https://www.mppef.gob.ve/wp-content/uploads/2026/11/Plan-Venezuela-Renace-ESP-ENG.pdf"
+    },
+    {
+     "ref": "HTI:pension_coverage",
+     "verdict": "confirmed",
+     "reason": "UN SDG: 1.0 (2022), 0.4 (2019).",
+     "url": "https://unstats.un.org/sdgapi/v1/sdg/Series/Data?seriesCode=SI_COV_PENSN&areaCode=332"
+    },
+    {
+     "ref": "IND:pension_coverage",
+     "verdict": "confirmed",
+     "reason": "UN SDG: 45.9 (2022).",
+     "url": "https://unstats.un.org/sdgapi/v1/sdg/Series/Data?seriesCode=SI_COV_PENSN&areaCode=356"
+    },
+    {
+     "ref": "CHN:pension_coverage",
+     "verdict": "confirmed",
+     "reason": "UN SDG: 100 (2022).",
+     "url": "https://unstats.un.org/sdgapi/v1/sdg/Series/Data?seriesCode=SI_COV_PENSN&areaCode=156"
+    },
+    {
+     "ref": "NGA:pension_coverage",
+     "verdict": "confirmed",
+     "reason": "UN SDG: 19.6 (2022).",
+     "url": "https://unstats.un.org/sdgapi/v1/sdg/Series/Data?seriesCode=SI_COV_PENSN&areaCode=566"
+    },
+    {
+     "ref": "IDN:pension_coverage",
+     "verdict": "confirmed",
+     "reason": "UN SDG: 31.2 (2021), from 14.8 in 2019.",
+     "url": "https://unstats.un.org/sdgapi/v1/sdg/Series/Data?seriesCode=SI_COV_PENSN&areaCode=360"
+    },
+    {
+     "ref": "BRA:pension_coverage",
+     "verdict": "confirmed",
+     "reason": "UN SDG: 88.6 (2022).",
+     "url": "https://unstats.un.org/sdgapi/v1/sdg/Series/Data?seriesCode=SI_COV_PENSN&areaCode=76"
+    },
+    {
+     "ref": "FRA:pension_spending_gdp_2050",
+     "verdict": "confirmed",
+     "reason": "API: 13.7. The number is right; the researcher flags it as predating the reform suspension and prefers COR. I did not check COR.",
+     "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_PAG@DF_PAG,/all?startPeriod=2017&dimensionAtObservation=AllDimensions"
+    },
+    {
+     "ref": "DEU:pension_spending_gdp_2050",
+     "verdict": "confirmed",
+     "reason": "API: 11.0.",
+     "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_PAG@DF_PAG,/all?startPeriod=2017&dimensionAtObservation=AllDimensions"
+    },
+    {
+     "ref": "ESP:pension_spending_gdp_2050",
+     "verdict": "confirmed",
+     "reason": "API: 17.3, the peak of the path.",
+     "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_PAG@DF_PAG,/all?startPeriod=2017&dimensionAtObservation=AllDimensions"
+    },
+    {
+     "ref": "CHE:pension_spending_gdp_2050",
+     "verdict": "refuted",
+     "reason": "The API does return 10.7, but the series goes 6.5 (2023), 6.4 (2025), 6.8 (2030), then blanks for 2035-2045, then 10.7. A jump of about 4 pp after blanks points to a different source or scope, and implies an elasticity near 0.8, far above the 0.30 median. Do not use it as a point on the same path; use 6.4 plus an elasticity.",
+     "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_PAG@DF_PAG,/all?startPeriod=2017&dimensionAtObservation=AllDimensions"
+    },
+    {
+     "ref": "KOR:pension_spending_gdp_2050",
+     "verdict": "confirmed",
+     "reason": "API: 6.3, from 2.0 in 2025.",
+     "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_PAG@DF_PAG,/all?startPeriod=2017&dimensionAtObservation=AllDimensions"
+    },
+    {
+     "ref": "USA:pension_spending_gdp_2050",
+     "verdict": "confirmed",
+     "reason": "API: 5.9.",
+     "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_PAG@DF_PAG,/all?startPeriod=2017&dimensionAtObservation=AllDimensions"
+    },
+    {
+     "ref": "BRA:pension_spending_gdp_2050",
+     "verdict": "confirmed",
+     "reason": "API: 12.3, from 8.5 in 2025; 13.9 in 2060.",
+     "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_PAG@DF_PAG,/all?startPeriod=2017&dimensionAtObservation=AllDimensions"
+    },
+    {
+     "ref": "CHN:pension_spending_gdp_2050",
+     "verdict": "confirmed",
+     "reason": "API: 9.5, only point available.",
+     "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_PAG@DF_PAG,/all?startPeriod=2017&dimensionAtObservation=AllDimensions"
+    },
+    {
+     "ref": "IND:pension_spending_gdp_2050",
+     "verdict": "refuted",
+     "reason": "The API returns 1.0, but it cannot be this country's total: current spending is already 2.8 (ILO) while the old-age ratio rises from 12.0 to 27.1 by 2054. It covers a narrower scheme. Exclude it from the model.",
+     "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_PAG@DF_PAG,/all?startPeriod=2017&dimensionAtObservation=AllDimensions"
+    },
+    {
+     "ref": "IDN:pension_spending_gdp_2050",
+     "verdict": "confirmed",
+     "reason": "API: 1.2, single point and probably narrow scope. ILO shows 1.5 for all social protection excluding health in 2022. Low confidence.",
+     "url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_PAG@DF_PAG,/all?startPeriod=2017&dimensionAtObservation=AllDimensions"
+    },
+    {
+     "ref": "COL:pension_assets_gdp",
+     "verdict": "confirmed",
+     "reason": "API: 28.267 (2025).",
+     "url": "https://sdmx.oecd.org/public/rest/data/OECD.DAF.CM,DSD_FP@DF_FPS,/all?startPeriod=2022&dimensionAtObservation=AllDimensions"
+    },
+    {
+     "ref": "USA:pension_assets_gdp",
+     "verdict": "confirmed",
+     "reason": "API: 160.73 (2025).",
+     "url": "https://sdmx.oecd.org/public/rest/data/OECD.DAF.CM,DSD_FP@DF_FPS,/all?startPeriod=2022&dimensionAtObservation=AllDimensions"
+    },
+    {
+     "ref": "JPN:pension_assets_gdp",
+     "verdict": "confirmed",
+     "reason": "API: 44.137 (2025) after 33.1 (2024). A jump of 11 pp in one year suggests a break; use with caution.",
+     "url": "https://sdmx.oecd.org/public/rest/data/OECD.DAF.CM,DSD_FP@DF_FPS,/all?startPeriod=2022&dimensionAtObservation=AllDimensions"
+    },
+    {
+     "ref": "NOR:pension_assets_gdp",
+     "verdict": "confirmed",
+     "reason": "API: 10.227 (2025), pension funds only; no all-vehicle total exists. Not comparable with the other rows.",
+     "url": "https://sdmx.oecd.org/public/rest/data/OECD.DAF.CM,DSD_FP@DF_FPS,/all?startPeriod=2022&dimensionAtObservation=AllDimensions"
+    },
+    {
+     "ref": "CHN:pension_assets_gdp",
+     "verdict": "confirmed",
+     "reason": "API: 3.003 (2025).",
+     "url": "https://sdmx.oecd.org/public/rest/data/OECD.DAF.CM,DSD_FP@DF_FPS,/all?startPeriod=2022&dimensionAtObservation=AllDimensions"
+    },
+    {
+     "ref": "IND:pension_assets_gdp",
+     "verdict": "confirmed",
+     "reason": "API: 15.596 (2025).",
+     "url": "https://sdmx.oecd.org/public/rest/data/OECD.DAF.CM,DSD_FP@DF_FPS,/all?startPeriod=2022&dimensionAtObservation=AllDimensions"
+    }
+   ],
+   "missing": [
+    "VENEZUELA social assistance is NOT a gap: Plan Venezuela Renace (Finance Ministry, Nov 2026), Table 12, gives social transfers of 3.4, 2.8, 3.5, 3.0 and 2.5% of GDP for 2021-2025, separate from pensions (2.4% in 2025). Government figure, weak verifiability. https://www.mppef.gob.ve/wp-content/uploads/2026/11/Plan-Venezuela-Renace-ESP-ENG.pdf",
+    "VENEZUELA has an official medium-term pension path: 3.5% of GDP in 2026, 3.4% in 2027, 3.6% in 2028, 4.1% in 2030, peak 4.4% in 2031, 3.9% in 2034 (same document, projections table). Use it instead of a generic elasticity to the mid-2030s.",
+    "VENEZUELA income floor already paid: the plan says the minimum comprehensive income rose to USD 240 a month and pensions to USD 70 a month in May 2026. The model should net these off; a 'pension under USD 1' is wrong in practice.",
+    "COLOMBIA implicit pension debt: the MFMP PDF itself confirms 94.4% of GDP without the reform and 121.5% with it (the researcher had the second figure only from press). https://img.lalr.co/cms/2026/06/13100316/MFMP-2026-1.pdf",
+    "COLOMBIA health pressure is absent from the parameters: the MFMP projects the capitation payment (UPC) rising from 5.2% of GDP in 2027 to 6.3% in 2037. That is more than the 0.7 pp pension rise and competes directly with UBI financing.",
+    "COLOMBIA minimum-wage drift: the MFMP assumes the minimum wage grows 2.46 pp above inflation each year, and minimum-wage pensions follow it. The model needs this indexation.",
+    "HOUSEHOLD versus INDIVIDUAL income effects: the household gross estimates seen are -0.333 (Sweden) and -0.523 (US). The recommended rich-country value of -0.25 matches individual estimates, so it understates the response if applied to household transfers.",
+    "PENSION OFFSET varies by country: EU aggregate 0.93, but the country median is 0.76 (Spain 0.66, Germany 0.72, Belgium 0.46, Hungary 0.00). Using 0.93 everywhere understates ageing costs.",
+    "NORWAY: the 2024 Ageing Report gives public pensions of 10.8% of GDP in 2022 and 12.5% in 2070, against 6.5 in SOCX for 2021. Pick one perimeter and denominator.",
+    "BOLSA FAMILIA uncertainty: the 90% bootstrap intervals are 0.20-3.6 and 0.84-5.5, much wider than the 2-3.2 shown.",
+    "Newer versions not read for magnitudes: Crosta et al., CEPR DP 21175 (February 2026), and Daruich and Fernandez, AER 114(1) 2024. The 4.4 pp and -12.9% figures come from earlier versions.",
+    "HAITI: a search extract of an IMF 2024 report gives social spending of 1.3% of GDP in FY2023, a broader concept than the 0.2% social assistance figure for 2019. Show as an upper bound, not as a replacement.",
+    "FIELD NAMING: 'poverty_line_national_lcu_month' holds a national poverty line for some countries, a food-based or PPP line for others and a minimum-income BENEFIT for the OECD rows. A cross-country UBI cost built on this field would be meaningless; split it into separate fields.",
+    "NOT CHECKED by me: the findings on Colombian court rulings, the German, Spanish, French, Korean, Swiss and Brazilian reforms, the US trust-fund dates, and the remaining OECD country rows not listed in the verdicts."
+   ]
+  }
+ },
+ {
+  "g": [
+   "automatizacion"
+  ],
+  "v": {
+   "verdicts": [
+    {
+     "ref": "ai_tfp_acemoglu",
+     "verdict": "confirmed",
+     "reason": "PDF opened: no more than 0.71% in total over 10 years (about 0.07%/yr), under 0.55% with hard tasks, 0.94% using Peng et al. The author treats even 0.71% as a likely upper bound. Annualisation is right. PIIE reports he would now revise it up 'a little bit', with no new figure.",
+     "url": "https://economics.mit.edu/sites/default/files/2024-04/The%20Simple%20Macroeconomics%20of%20AI.pdf"
+    },
+    {
+     "ref": "ai_tfp_oecd",
+     "verdict": "confirmed",
+     "reason": "Abstract gives 0.25-0.6pp annual TFP, equal to 0.4-0.9pp labour productivity. The 0.4 central is the collector's midpoint, not an OECD figure, and must be labelled as such.",
+     "url": "https://ideas.repec.org/p/oec/comaaa/29-en.html"
+    },
+    {
+     "ref": "ai_lp_oecd_g7_exposed",
+     "verdict": "confirmed",
+     "reason": "Brief opened: US and UK 0.4-1.3pp. The 0.5-1pp (medium) and 0.8-1.3pp (rapid) bands are G7-wide ranges, not US/UK-specific; slow is 0.2-0.4pp. The 0.75 central is therefore the midpoint of a G7 band and slightly understates a US/UK medium case. Labour productivity, not TFP.",
+     "url": "https://www.suerf.org/wp-content/uploads/2025/10/SUERF-Policy-Brief-1283_Filippucci-Gal-Laengle-Schief.pdf"
+    },
+    {
+     "ref": "ai_tfp_aghion_bunel",
+     "verdict": "confirmed",
+     "reason": "Paper gives 0.07-1.24pp with median 0.68pp TFP, and 0.8-1.3pp for the historical-analogy approach.",
+     "url": "https://www.frbsf.org/wp-content/uploads/AI-and-Growth-Aghion-Bunel.pdf"
+    },
+    {
+     "ref": "ai_pwbm_level_2035",
+     "verdict": "confirmed",
+     "reason": "1.5% by 2035, nearly 3% by 2055, 3.7% by 2075, peak 0.2pp in 2032, permanent effect under 0.04pp all seen. Low=high=central means no uncertainty was published, not that it is zero.",
+     "url": "https://budgetmodel.wharton.upenn.edu/issues/2025/9/8/projected-impact-of-generative-ai-on-future-productivity-growth"
+    },
+    {
+     "ref": "ai_tfp_goldman",
+     "verdict": "confirmed",
+     "reason": "Goldman article opened directly (5 Apr 2023): 7% (almost $7tn) of global GDP and productivity growth up 1.5pp over 10 years; seen_in_source can become true. But the id says 'tfp' while the source says 'productivity growth'. I did not see it defined as TFP, so do not feed it in as TFP without an adjustment.",
+     "url": "https://www.goldmansachs.com/insights/articles/generative-ai-could-raise-global-gdp-by-7-percent"
+    },
+    {
+     "ref": "ai_lp_mckinsey",
+     "verdict": "confirmed",
+     "reason": "Search extracts of the McKinsey report independently give 0.1-0.6% a year through 2040 for generative AI and 0.5-3.4pp with all work automation; another version says 0.2-3.3pp. The report page timed out, so this was not read at source. 0.35 is only a midpoint.",
+     "url": "https://www.mckinsey.com/capabilities/tech-and-ai/our-insights/the-economic-potential-of-generative-ai-the-next-productivity-frontier"
+    },
+    {
+     "ref": "ai_gdp_imf_us_10y",
+     "verdict": "confirmed",
+     "reason": "5.4 (high-TFP) and 1.8 (low-TFP) seen; the introduction says 5.6/1.9. The collector's central equals the top scenario, so using it as a neutral default biases the model upward. Treat 5.4 as high, 1.8 as low, and label any midpoint as a modelling choice. Read through a page-summarising tool.",
+     "url": "https://www.imf.org/-/media/files/publications/wp/2025/english/wpiea2025076-print-pdf.pdf.md"
+    },
+    {
+     "ref": "ai_gdp_imf_advanced_10y",
+     "verdict": "confirmed",
+     "reason": "4.7/1.6 for other advanced and 4.4/1.5 for EU and Switzerland seen. Central equals the high scenario. The paper's text does not say where Norway or the UK sit.",
+     "url": "https://www.imf.org/-/media/files/publications/wp/2025/english/wpiea2025076-print-pdf.pdf.md"
+    },
+    {
+     "ref": "ai_gdp_imf_china_10y",
+     "verdict": "confirmed",
+     "reason": "3.5/1.2 seen. Central equals the high scenario.",
+     "url": "https://www.imf.org/-/media/files/publications/wp/2025/english/wpiea2025076-print-pdf.pdf.md"
+    },
+    {
+     "ref": "ai_gdp_imf_em_latam_10y",
+     "verdict": "confirmed",
+     "reason": "3.2/1.1 (Latin America, Middle East, Africa) and 3.0/1.0 (emerging Asia) seen. Central equals the high scenario. The paper does not name Colombia's, Venezuela's or Nigeria's block in what I read, so assignment is the modeller's.",
+     "url": "https://www.imf.org/-/media/files/publications/wp/2025/english/wpiea2025076-print-pdf.pdf.md"
+    },
+    {
+     "ref": "ai_gdp_imf_lic_10y",
+     "verdict": "confirmed",
+     "reason": "2.7/0.9 for low-income countries and 2.2/0.7 for rest of world (mainly LICs) seen. Central equals the high scenario. Membership of Haiti, Bangladesh and Nigeria is not stated.",
+     "url": "https://www.imf.org/-/media/files/publications/wp/2025/english/wpiea2025076-print-pdf.pdf.md"
+    },
+    {
+     "ref": "ai_growth_imf_2026_global",
+     "verdict": "confirmed",
+     "reason": "Blog says the boost 'could be' on the order of half a point annually over the next decade: conditional wording, not a forecast, and it is growth, not TFP.",
+     "url": "https://www.imf.org/en/blogs/articles/2026/10/15/the-world-cant-afford-to-get-ai-wrong/index.md"
+    },
+    {
+     "ref": "ai_lp_measured_us_2025_26",
+     "verdict": "confirmed",
+     "reason": "0.3-1pp, 4.4pp extrapolation and about 0.4pp from time savings all seen. Two qualifiers: this is a judgemental vendor estimate, not a measurement as the id suggests; and the report attributes weak utilization-adjusted TFP largely to industries with little relation to AI, which the note omits.",
+     "url": "https://www.anthropic.com/research/economic-index-december-2026-report"
+    },
+    {
+     "ref": "us_lp_growth_yoy_2026q3",
+     "verdict": "confirmed",
+     "reason": "2.4% year on year, 4.9% annualised, 2.3% since Q4 2019, 1.5% in 2007-19, 2.2% since 1947, labour share 52.7% (series low) all seen. Low and high are other periods, not bounds.",
+     "url": "https://www.bls.gov/news.release/archives/prod2_12082026.htm"
+    },
+    {
+     "ref": "us_tfp_growth_2025",
+     "verdict": "confirmed",
+     "reason": "BLS page: +0.8% in 2025 (output 2.6%, inputs 1.7%) after +1.5% in 2024.",
+     "url": "https://www.bls.gov/mfp/mprd.htm"
+    },
+    {
+     "ref": "ai_lp_firm_survey_2025",
+     "verdict": "confirmed",
+     "reason": "734 executives, 0.6% in 2025, 1.8% (1.9% weighted) expected for 2026, employment effect under 0.4% all seen. The 1.8 is an expectation for another year, not an upper bound.",
+     "url": "https://www.richmondfed.org/-/media/RichmondFedOrg/research/national_economy/cfo_survey/academic_publications/AI_survey.pdf"
+    },
+    {
+     "ref": "gdp_growth_rapid_ai_expert",
+     "verdict": "confirmed",
+     "reason": "Economists, rapid scenario: 3.3% (1.2-5.5) for 2025-29 and 3.5% (1.0-7.0) for 2045-49; TFP figures also match. Economists give this scenario only 14% probability, so it is a stress case. AI experts' median is higher, 5.3% (2.3-9.3).",
+     "url": "https://www.chicagofed.org/-/media/publications/working-papers/2026/wp2026-07.pdf"
+    },
+    {
+     "ref": "lfpr_rapid_ai_2050",
+     "verdict": "confirmed",
+     "reason": "62% to 55% and 44.77-64.69 (pooled p10-p90) seen. The collector's caveat is slightly off: a footnote compares slow and rapid scenarios (59.2% vs 55%) and attributes about 60% of the fall, 4.2pp, to AI; the abstract rounds to 'roughly half'. Use about 4.2pp rather than 3.5pp. The p10 falls below the paper's 45% winsorization floor, so the true lower tail is uncertain.",
+     "url": "https://www.chicagofed.org/-/media/publications/working-papers/2026/wp2026-07.pdf"
+    },
+    {
+     "ref": "labor_share_decline_per_decade",
+     "verdict": "confirmed",
+     "reason": "The 5pp over 35 years is in the paper's introduction (search extract of the NBER PDF), not the abstract as the locator says; I opened the abstract and it has no such number. 5/35*10=1.4 is correct arithmetic. Corporate sector only.",
+     "url": "https://www.nber.org/papers/w19136"
+    },
+    {
+     "ref": "labor_share_ai_acemoglu_10y",
+     "verdict": "confirmed",
+     "reason": "Paper: capital share of national income rises by about 0.38 percentage points.",
+     "url": "https://economics.mit.edu/sites/default/files/2024-04/The%20Simple%20Macroeconomics%20of%20AI.pdf"
+    },
+    {
+     "ref": "labor_share_shock_imf",
+     "verdict": "confirmed",
+     "reason": "Note states an assumed 5.5pp labour share decline; output gains almost 10% and 16%, TFP almost 4% in the third scenario. These compare steady states, so the shock must not be entered as a per-decade rate, as the 'suggested scenarios' finding does.",
+     "url": "https://www.imf.org/-/media/files/publications/sdn/2024/english/sdnea2024001.pdf.md"
+    },
+    {
+     "ref": "labor_share_us_2030_scenarios",
+     "verdict": "confirmed",
+     "reason": "55.0/54.0/52.0% and 53.7% in Q1 2026 seen. BLS Q3 2026 is 52.7%, already below the moderate 2030 value, so the scenario levels are stale as a starting point. Apply changes only.",
+     "url": "https://budgetlab.yale.edu/research/how-potential-ai-futures-would-play-out-current-tax-system"
+    },
+    {
+     "ref": "ai_revenue_rapid_2030",
+     "verdict": "confirmed",
+     "reason": "Up to $246bn or 3.7% over CBO baseline seen, as the maximum case (rapid growth plus rising labour-income inequality). Central therefore equals the maximum: treat 3.7 as high. The low of 0 is an admitted placeholder, not sourced. Federal revenue only.",
+     "url": "https://budgetlab.yale.edu/research/how-potential-ai-futures-would-play-out-current-tax-system"
+    },
+    {
+     "ref": "robot_employment_effect",
+     "verdict": "confirmed",
+     "reason": "Published abstract: 0.2pp per robot per 1,000 workers; NBER version 0.18-0.34pp, both opened.",
+     "url": "https://dspace.mit.edu/handle/1721.1/130324"
+    },
+    {
+     "ref": "robot_wage_effect",
+     "verdict": "confirmed",
+     "reason": "Published abstract: 0.42%; NBER version 0.25-0.5%, both opened.",
+     "url": "https://dspace.mit.edu/handle/1721.1/130324"
+    },
+    {
+     "ref": "diffusion_lag_mean_all",
+     "verdict": "confirmed",
+     "reason": "Draft Table 1 total: mean 45, SD 35, P10 10, P50 39, P90 85. The draft's alternative specification (non-homotheticities) gives 41. Published 2018 tables were not accessible.",
+     "url": "https://www.economics.utoronto.ca/index.php/index/research/downloadSeminarFile/9147"
+    },
+    {
+     "ref": "diffusion_lag_digital",
+     "verdict": "confirmed",
+     "reason": "Table 1: internet 7 (2-11), cellphones 13 (9-18), PCs 17 (13-20). Lag counts from invention, not from frontier adoption, so using 13 years as a gap behind the US would overstate it.",
+     "url": "https://www.economics.utoronto.ca/index.php/index/research/downloadSeminarFile/9147"
+    },
+    {
+     "ref": "diffusion_intensity_relative",
+     "verdict": "confirmed",
+     "reason": "Mean -0.6 and the 55% statement seen, as are P10 -1.7, P90 0.2 and the 0.62% annual decline. But the result is specification-dependent: Table 11, which allows for income effects, gives a mean of -0.3 (about 74%, my exponential) and a 0.44% divergence. 55% is the pessimistic specification, and income is already a driver in the model, so double counting is possible.",
+     "url": "https://www.economics.utoronto.ca/index.php/index/research/downloadSeminarFile/9147"
+    },
+    {
+     "ref": "ai_exposure_advanced",
+     "verdict": "confirmed",
+     "reason": "60% with a 27/33 split seen. The low of 27 is a component, not a bound; never sample between them.",
+     "url": "https://www.imf.org/-/media/files/publications/sdn/2024/english/sdnea2024001.pdf.md"
+    },
+    {
+     "ref": "ai_exposure_emerging",
+     "verdict": "confirmed",
+     "reason": "40% with a 16/24 split seen. Low is a component, not a bound.",
+     "url": "https://www.imf.org/-/media/files/publications/sdn/2024/english/sdnea2024001.pdf.md"
+    },
+    {
+     "ref": "ai_exposure_lic",
+     "verdict": "confirmed",
+     "reason": "26% with an 8/18 split seen. Low is a component, not a bound.",
+     "url": "https://www.imf.org/-/media/files/publications/sdn/2024/english/sdnea2024001.pdf.md"
+    },
+    {
+     "ref": "ai_automation_risk_lmic",
+     "verdict": "confirmed",
+     "reason": "4.5% vs 14.2%, and 16.2% vs 18.7%, seen. High is the high-income group's value and must not be used as an upper bound for poor countries.",
+     "url": "https://www.worldbank.org/en/news/press-release/2026/08/04/ai-offers-lifeline-to-developing-economies-in-an-era-of-weak-growth"
+    },
+    {
+     "ref": "swf_real_return_gpfg",
+     "verdict": "confirmed",
+     "reason": "Net real return 4.50 since 1998, 5.94 (15y), 6.24 (10y), 4.07 (5y), 15.55 (12m), as at 30 June 2026.",
+     "url": "https://www.nbim.no/en/investments/returns/"
+    },
+    {
+     "ref": "equity_real_return_us",
+     "verdict": "confirmed",
+     "reason": "UBS: US equities 9.8% nominal and 6.6% real; bonds 4.6/1.6; DM 8.5% and EM 6.9% nominal USD. The low of 4.6 is another study's 16-country figure, so the range mixes definitions. Not a suitable default for a global fund.",
+     "url": "https://www.ubs.com/content/dam/assets/wm/static/cio/documents/giry2026-summary-public.pdf"
+    },
+    {
+     "ref": "risky_asset_real_return_16c",
+     "verdict": "confirmed",
+     "reason": "Table 3 full sample: arithmetic 6.89 equity and 7.05 housing; geometric 4.64 and 6.61; equity SD 21.94. I did not locate the source of the 6-8 range. For annual compounding use the geometric values, never 7.",
+     "url": "https://fraser.stlouisfed.org/files/docs/historical/frbsf/workingpapers/frbsf_wp2017-25.pdf"
+    },
+    {
+     "ref": "COL:aipi",
+     "verdict": "confirmed",
+     "reason": "API returns 0.48949. I re-pulled all 24 countries and every listed AIPI value matches to 3 decimals.",
+     "url": "https://www.imf.org/external/datamapper/api/v1/AI_PI"
+    },
+    {
+     "ref": "VEN:aipi",
+     "verdict": "confirmed",
+     "reason": "API returns 0.27458.",
+     "url": "https://www.imf.org/external/datamapper/api/v1/AI_PI"
+    },
+    {
+     "ref": "HTI:aipi",
+     "verdict": "confirmed",
+     "reason": "API returns 0.26825.",
+     "url": "https://www.imf.org/external/datamapper/api/v1/AI_PI"
+    },
+    {
+     "ref": "USA:aipi",
+     "verdict": "confirmed",
+     "reason": "API returns 0.77127.",
+     "url": "https://www.imf.org/external/datamapper/api/v1/AI_PI"
+    },
+    {
+     "ref": "CHN:aipi",
+     "verdict": "confirmed",
+     "reason": "API returns 0.63545.",
+     "url": "https://www.imf.org/external/datamapper/api/v1/AI_PI"
+    },
+    {
+     "ref": "IND:aipi",
+     "verdict": "confirmed",
+     "reason": "API returns 0.49250.",
+     "url": "https://www.imf.org/external/datamapper/api/v1/AI_PI"
+    },
+    {
+     "ref": "KOR:robot_density",
+     "verdict": "confirmed",
+     "reason": "Release of 12 Nov 2026: 1,066.",
+     "url": "https://ifr.org/ifr-press-releases/news/robot-density-highest-in-south-korea-singapore-and-germany"
+    },
+    {
+     "ref": "SGP:robot_density",
+     "verdict": "confirmed",
+     "reason": "873 seen.",
+     "url": "https://ifr.org/ifr-press-releases/news/robot-density-highest-in-south-korea-singapore-and-germany"
+    },
+    {
+     "ref": "DEU:robot_density",
+     "verdict": "confirmed",
+     "reason": "469 seen.",
+     "url": "https://ifr.org/ifr-press-releases/news/robot-density-highest-in-south-korea-singapore-and-germany"
+    },
+    {
+     "ref": "JPN:robot_density",
+     "verdict": "confirmed",
+     "reason": "452 seen.",
+     "url": "https://ifr.org/ifr-press-releases/news/robot-density-highest-in-south-korea-singapore-and-germany"
+    },
+    {
+     "ref": "USA:robot_density",
+     "verdict": "confirmed",
+     "reason": "323 seen.",
+     "url": "https://ifr.org/ifr-press-releases/news/robot-density-highest-in-south-korea-singapore-and-germany"
+    },
+    {
+     "ref": "CAN:robot_density",
+     "verdict": "confirmed",
+     "reason": "242 seen.",
+     "url": "https://ifr.org/ifr-press-releases/news/robot-density-highest-in-south-korea-singapore-and-germany"
+    },
+    {
+     "ref": "CHN:robot_density",
+     "verdict": "confirmed",
+     "reason": "193, ranked 19th, based on National Economic Census employment. The older 470/567 figures are not comparable.",
+     "url": "https://ifr.org/ifr-press-releases/news/robot-density-highest-in-south-korea-singapore-and-germany"
+    },
+    {
+     "ref": "SWE:robot_density",
+     "verdict": "confirmed",
+     "reason": "377 seen in the earlier edition. It is not comparable with the 2025-edition values for the other countries.",
+     "url": "https://ifr.org/ifr-press-releases/news/robot-density-surges-in-europe-asia-and-americas"
+    },
+    {
+     "ref": "CHE:robot_density",
+     "verdict": "confirmed",
+     "reason": "294 seen in the earlier edition. Same edition mismatch as Sweden.",
+     "url": "https://ifr.org/ifr-press-releases/news/robot-density-surges-in-europe-asia-and-americas"
+    },
+    {
+     "ref": "COL:ai_diffusion",
+     "verdict": "corrected",
+     "corrected_central": 25.9,
+     "reason": "22.0 is right for 2025 H2 but outdated. The Microsoft Q2 2026 report gives 25.9 (Q1 24.5).",
+     "url": "https://www.microsoft.com/en-us/research/wp-content/uploads/2026/09/Microsoft-AI-Diffusion-Report-2026-Q2.pdf"
+    },
+    {
+     "ref": "IND:ai_diffusion",
+     "verdict": "corrected",
+     "corrected_central": 18.5,
+     "reason": "15.7 correct for 2025 H2; Q2 2026 is 18.5.",
+     "url": "https://www.microsoft.com/en-us/research/wp-content/uploads/2026/09/Microsoft-AI-Diffusion-Report-2026-Q2.pdf"
+    },
+    {
+     "ref": "CHN:ai_diffusion",
+     "verdict": "corrected",
+     "corrected_central": 17.5,
+     "reason": "16.3 correct for 2025 H2; Q2 2026 is 17.5. Microsoft says its next, broader measure should raise China in particular, so this is probably an underestimate.",
+     "url": "https://www.microsoft.com/en-us/research/wp-content/uploads/2026/09/Microsoft-AI-Diffusion-Report-2026-Q2.pdf"
+    },
+    {
+     "ref": "VEN:ai_diffusion",
+     "verdict": "corrected",
+     "corrected_central": 11.3,
+     "reason": "9.0 correct for 2025 H2; Q2 2026 is 11.3.",
+     "url": "https://www.microsoft.com/en-us/research/wp-content/uploads/2026/09/Microsoft-AI-Diffusion-Report-2026-Q2.pdf"
+    },
+    {
+     "ref": "HTI:ai_diffusion",
+     "verdict": "corrected",
+     "corrected_central": 8.9,
+     "reason": "7.6 correct for 2025 H2; Q2 2026 is 8.9.",
+     "url": "https://www.microsoft.com/en-us/research/wp-content/uploads/2026/09/Microsoft-AI-Diffusion-Report-2026-Q2.pdf"
+    },
+    {
+     "ref": "NGA:ai_diffusion",
+     "verdict": "corrected",
+     "corrected_central": 10.4,
+     "reason": "9.3 correct for 2025 H2; Q2 2026 is 10.4.",
+     "url": "https://www.microsoft.com/en-us/research/wp-content/uploads/2026/09/Microsoft-AI-Diffusion-Report-2026-Q2.pdf"
+    },
+    {
+     "ref": "IDN:ai_diffusion",
+     "verdict": "corrected",
+     "corrected_central": 14.8,
+     "reason": "12.7 correct for 2025 H2; Q2 2026 is 14.8.",
+     "url": "https://www.microsoft.com/en-us/research/wp-content/uploads/2026/09/Microsoft-AI-Diffusion-Report-2026-Q2.pdf"
+    },
+    {
+     "ref": "BRA:ai_diffusion",
+     "verdict": "corrected",
+     "corrected_central": 20.2,
+     "reason": "17.1 correct for 2025 H2; Q2 2026 is 20.2.",
+     "url": "https://www.microsoft.com/en-us/research/wp-content/uploads/2026/09/Microsoft-AI-Diffusion-Report-2026-Q2.pdf"
+    },
+    {
+     "ref": "BGD:ai_diffusion",
+     "verdict": "corrected",
+     "corrected_central": 8,
+     "reason": "7.1 correct for 2025 H2; Q2 2026 is 8.0.",
+     "url": "https://www.microsoft.com/en-us/research/wp-content/uploads/2026/09/Microsoft-AI-Diffusion-Report-2026-Q2.pdf"
+    },
+    {
+     "ref": "USA:ai_diffusion",
+     "verdict": "corrected",
+     "corrected_central": 33,
+     "reason": "28.3 correct for 2025 H2; Q2 2026 is 33.0.",
+     "url": "https://www.microsoft.com/en-us/research/wp-content/uploads/2026/09/Microsoft-AI-Diffusion-Report-2026-Q2.pdf"
+    },
+    {
+     "ref": "AUS:ai_diffusion",
+     "verdict": "corrected",
+     "corrected_central": 40.7,
+     "reason": "36.9 correct for 2025 H2; Q2 2026 is 40.7.",
+     "url": "https://www.microsoft.com/en-us/research/wp-content/uploads/2026/09/Microsoft-AI-Diffusion-Report-2026-Q2.pdf"
+    },
+    {
+     "ref": "DEU:ai_diffusion",
+     "verdict": "corrected",
+     "corrected_central": 32.3,
+     "reason": "28.6 correct for 2025 H2; Q2 2026 is 32.3.",
+     "url": "https://www.microsoft.com/en-us/research/wp-content/uploads/2026/09/Microsoft-AI-Diffusion-Report-2026-Q2.pdf"
+    },
+    {
+     "ref": "FRA:ai_diffusion",
+     "verdict": "corrected",
+     "corrected_central": 49.6,
+     "reason": "44.0 correct for 2025 H2; Q2 2026 is 49.6.",
+     "url": "https://www.microsoft.com/en-us/research/wp-content/uploads/2026/09/Microsoft-AI-Diffusion-Report-2026-Q2.pdf"
+    },
+    {
+     "ref": "ESP:ai_diffusion",
+     "verdict": "corrected",
+     "corrected_central": 45.1,
+     "reason": "41.8 correct for 2025 H2; Q2 2026 is 45.1.",
+     "url": "https://www.microsoft.com/en-us/research/wp-content/uploads/2026/09/Microsoft-AI-Diffusion-Report-2026-Q2.pdf"
+    },
+    {
+     "ref": "NOR:ai_diffusion",
+     "verdict": "corrected",
+     "corrected_central": 49.4,
+     "reason": "46.4 correct for 2025 H2; Q2 2026 is 49.4.",
+     "url": "https://www.microsoft.com/en-us/research/wp-content/uploads/2026/09/Microsoft-AI-Diffusion-Report-2026-Q2.pdf"
+    },
+    {
+     "ref": "FIN:ai_diffusion",
+     "verdict": "corrected",
+     "corrected_central": 30.6,
+     "reason": "27.3 correct for 2025 H2; Q2 2026 is 30.6.",
+     "url": "https://www.microsoft.com/en-us/research/wp-content/uploads/2026/09/Microsoft-AI-Diffusion-Report-2026-Q2.pdf"
+    },
+    {
+     "ref": "SWE:ai_diffusion",
+     "verdict": "corrected",
+     "corrected_central": 37.3,
+     "reason": "33.3 correct for 2025 H2; Q2 2026 is 37.3.",
+     "url": "https://www.microsoft.com/en-us/research/wp-content/uploads/2026/09/Microsoft-AI-Diffusion-Report-2026-Q2.pdf"
+    },
+    {
+     "ref": "GBR:ai_diffusion",
+     "verdict": "corrected",
+     "corrected_central": 43.7,
+     "reason": "38.9 correct for 2025 H2; Q2 2026 is 43.7.",
+     "url": "https://www.microsoft.com/en-us/research/wp-content/uploads/2026/09/Microsoft-AI-Diffusion-Report-2026-Q2.pdf"
+    },
+    {
+     "ref": "CHE:ai_diffusion",
+     "verdict": "corrected",
+     "corrected_central": 39.1,
+     "reason": "34.8 correct for 2025 H2; Q2 2026 is 39.1.",
+     "url": "https://www.microsoft.com/en-us/research/wp-content/uploads/2026/09/Microsoft-AI-Diffusion-Report-2026-Q2.pdf"
+    },
+    {
+     "ref": "JPN:ai_diffusion",
+     "verdict": "corrected",
+     "corrected_central": 24.7,
+     "reason": "19.1 correct for 2025 H2; Q2 2026 is 24.7.",
+     "url": "https://www.microsoft.com/en-us/research/wp-content/uploads/2026/09/Microsoft-AI-Diffusion-Report-2026-Q2.pdf"
+    },
+    {
+     "ref": "KOR:ai_diffusion",
+     "verdict": "corrected",
+     "corrected_central": 40.6,
+     "reason": "30.7 correct for 2025 H2; Q2 2026 is 40.6, the largest revision in the set.",
+     "url": "https://www.microsoft.com/en-us/research/wp-content/uploads/2026/09/Microsoft-AI-Diffusion-Report-2026-Q2.pdf"
+    },
+    {
+     "ref": "SGP:ai_diffusion",
+     "verdict": "corrected",
+     "corrected_central": 64.3,
+     "reason": "60.9 correct for 2025 H2; Q2 2026 is 64.3.",
+     "url": "https://www.microsoft.com/en-us/research/wp-content/uploads/2026/09/Microsoft-AI-Diffusion-Report-2026-Q2.pdf"
+    },
+    {
+     "ref": "CAN:ai_diffusion",
+     "verdict": "corrected",
+     "corrected_central": 38.5,
+     "reason": "35.0 correct for 2025 H2; Q2 2026 is 38.5.",
+     "url": "https://www.microsoft.com/en-us/research/wp-content/uploads/2026/09/Microsoft-AI-Diffusion-Report-2026-Q2.pdf"
+    },
+    {
+     "ref": "NZL:ai_diffusion",
+     "verdict": "corrected",
+     "corrected_central": 44.1,
+     "reason": "40.5 correct for 2025 H2; Q2 2026 is 44.1.",
+     "url": "https://www.microsoft.com/en-us/research/wp-content/uploads/2026/09/Microsoft-AI-Diffusion-Report-2026-Q2.pdf"
+    }
+   ],
+   "missing": [
+    "CBO (Feb 2026 baseline) adds only about 0.1pp per year to productivity/TFP growth for AI over 2026-2036. An official budget forecaster sits well below the proposed 0.3-0.4 central for the frontier. Seen in the PIIE article and search extracts of AEI and Third Way; CBO's own PDF returned 403. https://www.piie.com/blogs/realtime-economics/2026/ai-will-help-budgets-unlikely-save-them",
+    "UK OBR attributes 0.2pp per year of productivity growth to AI, yet cut its overall productivity forecast because other factors more than offset it (via PIIE). AI gains should not be stacked on an unchanged baseline trend. https://www.piie.com/blogs/realtime-economics/2026/ai-will-help-budgets-unlikely-save-them",
+    "ECB staff (Vujcic speech, 4 Dec 2026): swift and broad adoption could add 0.3-0.4pp per year to euro-area productivity growth, roughly half with slower adoption. Relevant for DEU, FRA, ESP, FIN. Search extract only; PIIE quotes an ECB range of 0.2-0.4. https://thenextweb.com/news/cb-vujcic-ai-productivity-euro-area",
+    "Official and institutional estimates cluster at 0.1-0.4pp per year, below Aghion-Bunel (0.68) and Goldman (1.5). My judgement, not a source: a central of about 0.2-0.3pp TFP for the frontier is more defensible than 0.3-0.4, keeping 0.4-0.7 as optimistic.",
+    "Debt evidence directly relevant to UBI finance (Furman, PIIE 2026): stabilising US debt would need about 0.8-1.8pp of extra growth sustained for decades; adding 0.5pp leaves debt still rising in his base case, at about 183-185% of GDP in 2056 versus about 220% without AI. Gains are roughly halved if AI shifts income to capital and people leave the labour force. https://www.piie.com/blogs/realtime-economics/2026/ai-will-help-budgets-unlikely-save-them",
+    "Pension spending indexed to wages absorbs AI growth gains: the same article finds Korea (2.5pp) and Germany (1.8pp) need much more extra productivity growth to return debt to its 2026 level by 2056 than France (0.9pp) or Japan and Spain (0.5pp). The fiscal block should index pensions to wages where that is the law.",
+    "Karger et al.: economists give the rapid scenario 14.0% probability, moderate 47.4%, slow 38.6%. Use these as scenario weights instead of equal weights. https://www.chicagofed.org/-/media/publications/working-papers/2026/wp2026-07.pdf",
+    "Error in the 'suggested scenarios' finding: it lists -5.5pp as a labour-share path per decade next to -0.4 and -1.4. The IMF 5.5pp is a one-off assumed shock between steady states, calibrated to the UK over 1980-2014, about 1.6pp per decade over that calibration period (my arithmetic).",
+    "Comin-Mestieri's own alternative specification with income effects gives a mean intensive margin of -0.3 log points (about 74% of the Western level) rather than -0.6 (55%). Offer 55-74% as a range. https://www.economics.utoronto.ca/index.php/index/research/downloadSeminarFile/9147"
+   ]
+  }
+ }
+]
