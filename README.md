@@ -2,6 +2,8 @@
 
 **Úselo en línea:** https://arbeyaragon.github.io/PLUTO/
 
+**El video (6 minutos, con voz):** https://arbeyaragon.github.io/PLUTO/video/ · el análisis, seis propuestas para Colombia y en qué se apoya cada una. También como archivo: [video/pluto.mp4](video/pluto.mp4). Se regenera con `node video/construir.js` (cifras, guion y voz; necesita macOS) y `node video/grabar.js` (graba el MP4; necesita Chrome y ffmpeg). La voz es sintética.
+
 
 Simulador de una pregunta incómoda: **¿puede este país pagarle un piso de ingreso a toda su gente de aquí a 2050?**
 Pluto era el dios griego de la riqueza. Aristófanes lo pintó ciego: repartía sin mirar a quién.

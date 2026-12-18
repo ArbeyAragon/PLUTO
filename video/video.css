@@ -1,0 +1,49 @@
+/* Pluto · el video. El escenario mide siempre 1280 × 720 y se escala: así la grabación y la página se ven igual. */
+.vid-cabeza{padding-bottom:14px}
+.vid{padding:0 clamp(16px,3vw,40px) 32px;max-width:1360px}
+.caja{position:relative;width:100%;overflow:hidden;border-radius:10px;background:#ECEAF4;box-shadow:0 1px 0 var(--raya)}
+.tablado{position:absolute;left:0;top:0;width:1280px;height:720px;transform-origin:0 0;background:#ECEAF4;color:#2A1638;cursor:pointer;font-family:var(--letra);padding:26px 50px 0;color-scheme:light}
+.tablado .arriba{display:flex;align-items:center;gap:14px;height:50px}
+.tablado h2{font:700 40px/1 var(--titulo);letter-spacing:-.01em;margin-right:auto;color:#2A1638}
+#cuenta{font:600 17px var(--letra);color:#625272}
+#lienzo{display:block;width:1180px;height:420px;margin-top:20px;overflow:visible}
+#lienzo text{font-family:var(--letra);fill:#625272;font-size:19px}
+#lienzo .f{fill:#2A1638;font-weight:700;font-size:21px}
+#lienzo .g{fill:#2A1638;font:700 34px var(--titulo)}
+#lienzo .h{fill:#2A1638;font:700 30px var(--titulo)}
+#lienzo .q{fill:#2A1638;font:700 52px var(--titulo);letter-spacing:-.01em}
+#lienzo .xl{fill:#2A1638;font:700 104px var(--titulo);letter-spacing:-.03em}
+#lienzo .xl2{fill:#C42D63;font:700 64px var(--titulo)}
+#lienzo .num{fill:#C42D63;font:700 60px var(--titulo)}
+#lienzo .ficha{fill:#fff;font:700 21px var(--letra)}
+#frase{position:absolute;left:50px;right:50px;top:528px;margin:0;font:600 27px/1.28 var(--letra);color:#2A1638;min-height:104px;text-wrap:balance}
+#base{position:absolute;left:50px;right:50px;bottom:24px;margin:0;font:400 15px/1.3 var(--letra);color:#625272}
+.avance{position:absolute;left:0;right:0;bottom:0;height:8px;background:#DFDBEC}.avance i{display:block;height:100%;width:0;background:#C42D63}
+.mandos{display:flex;gap:14px;align-items:center;margin-top:12px}
+.mandos input{flex:1;min-width:0;accent-color:var(--acido);height:32px}
+#reloj{font-variant-numeric:tabular-nums;color:var(--tinta2);white-space:nowrap}
+.boton.fuerte{background:var(--tinta);color:var(--fondo);border-color:var(--tinta);min-width:9.5em;font-weight:700}
+.nota{color:var(--tinta2);font-size:.92rem}
+.dos{display:grid;grid-template-columns:minmax(220px,290px) minmax(0,1fr);gap:32px;margin-top:28px;align-items:start}
+.dos h2{margin-bottom:10px}
+#capitulos{list-style:none;margin:0;padding:0;counter-reset:c}
+#capitulos li{counter-increment:c}
+#capitulos button{display:flex;gap:8px;width:100%;text-align:left;background:none;border:0;border-radius:6px;padding:8px 10px;min-height:40px;cursor:pointer;align-items:baseline}
+#capitulos button::before{content:counter(c) ".";color:var(--tinta2);min-width:1.6em}
+#capitulos button span{margin-left:auto;color:var(--tinta2);font-variant-numeric:tabular-nums}
+#capitulos button:hover{background:var(--hondo)}
+#capitulos button[aria-current=true]{background:var(--tinta);color:var(--fondo)}
+#capitulos button[aria-current=true] span,#capitulos button[aria-current=true]::before{color:inherit}
+.tabla{border-collapse:collapse;width:100%;min-width:640px}
+.tabla th,.tabla td{text-align:left;vertical-align:top;padding:10px 12px 10px 0;border-top:1px solid var(--raya)}
+.tabla thead th{border-top:0;color:var(--tinta2);font-weight:600;font-size:.9rem}
+.tabla tbody th{width:26%}.tabla td:last-child{color:var(--tinta2);width:30%}
+.rollo{overflow-x:auto}
+.guion{margin-top:28px}.guion summary{font:700 1.2rem var(--titulo);cursor:pointer;padding:8px 0}
+.guion h3{margin-top:18px}.guion .fuente{color:var(--tinta2);font-size:.92rem}.guion p{max-width:75ch}
+@media (max-width:760px){.dos{grid-template-columns:minmax(0,1fr)}.mandos{flex-wrap:wrap}.mandos input{flex-basis:100%;order:3}}
+/* modo de grabación: solo el escenario, a tamaño real */
+body.grabar{margin:0;background:#ECEAF4;overflow:hidden}
+body.grabar header,body.grabar footer,body.grabar .mandos,body.grabar .nota,body.grabar .dos,body.grabar .guion,body.grabar #aviso{display:none!important}
+body.grabar .vid{padding:0;max-width:none}body.grabar .caja{width:1280px;height:720px;border-radius:0}
+@media (max-width:760px){.tabla{min-width:0}.tabla thead{display:none}.tabla tr,.tabla th,.tabla td{display:block;width:auto!important;padding-right:0}.tabla td{border-top:0;padding-top:0}}
